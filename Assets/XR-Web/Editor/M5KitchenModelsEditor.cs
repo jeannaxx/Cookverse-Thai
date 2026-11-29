@@ -17,7 +17,7 @@ public static class M5KitchenModelsEditor
 
     private static readonly string[] Names =
     {
-        "Wok", "Mortar", "Pestle", "Spatula", "Board", "Cleaver", "ChefKnife", "Plate", "Bowl",
+        "Wok", "Mortar", "Pestle", "Spatula", "Board", "Cleaver", "ChefKnife",   // จาน/ชามเอาออก (29 พ.ย.) ใช้กล่องเดิมไปก่อน
         "Tray", "Pot", "PotLid", "Stove", "Rack", "Sink", "Fork",
     };
 
@@ -50,14 +50,11 @@ public static class M5KitchenModelsEditor
         new Slot { model = "Cleaver", target = "Knife ", fit = Fit.Free, wideDir = Vector3.right, byLength = true },
         new Slot { model = "Mortar", target = "Mortar ", fit = Fit.Counter },
         new Slot { model = "Pestle", target = "Mortar ", fit = Fit.InMortar, wideDir = Vector3.down },
-        new Slot { model = "Plate", target = "Plates", fit = Fit.Counter },
-        new Slot { model = "Bowl", target = "ServingBowl", fit = Fit.Counter },
         new Slot { model = "Tray", target = "ServingTray", fit = Fit.Counter },
         new Slot { model = "Sink", target = "WashingCounter", fit = Fit.Counter, hideExtra = new[] { "Sink " }, fill = 1f },
         // ของที่หยิบได้ (GameplayTest_M1) — โมเดลเป็นลูกของตัวหยิบ จึงขยับตามมือ
         new Slot { model = "Spatula", target = "Spatula_Grabbable", fit = Fit.Free, measure = new[] { "Handle", "Blade" }, wideDir = Vector3.up, byLength = true },
         new Slot { model = "ChefKnife", target = "Kitchen_Knife", fit = Fit.Free, measure = new[] { "Knife_Handle", "Knife_Blade" }, wideDir = Vector3.right, byLength = true },
-        new Slot { model = "Plate", target = "Serving_Plate", fit = Fit.Counter, measure = new[] { "Plate" }, byLength = true },
         // เขียงที่ใช้หั่นจริง (สถานีหั่นของ M1) — เพิ่ม 9 พ.ย. แชท M1
         new Slot { model = "Board", target = "CuttingBoard_Station", fit = Fit.Counter, byLength = true },
     };
