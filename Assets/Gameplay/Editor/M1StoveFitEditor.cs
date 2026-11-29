@@ -98,7 +98,7 @@ public static class M1StoveFitEditor
     // ซ่อนภาพ Pan_Base / Pan_Rim / Pan_Handle ทุกเมนู (คง Collider ไว้รองของในกระทะ/หม้อ)
     // วางโมเดล Wok ของ M5 บนหัวเตา ด้ามชี้ไปทาง +X (ที่เดิมของด้ามกล่อง) · เฉพาะเมนูกระทะ (MenuOnly)
     private const string WokPrefabPath = "Assets/XR-Web/Art/Kitchen/Prefabs/Wok.prefab";
-    private const float WokBowlDiameter = 0.30f;
+    private const float WokBowlDiameter = 0.32f;   // กระทะจริง ~32 ซม. (CLAUDE.md)
 
     private static void DressWok(Transform station, Bounds stove)
     {
@@ -146,16 +146,17 @@ public static class M1StoveFitEditor
         Vector3 handleDir = alongX ? (handleHigh ? Vector3.right : Vector3.left) : (handleHigh ? Vector3.forward : Vector3.back);
         wok.transform.rotation = Quaternion.FromToRotation(handleDir, Vector3.right);
 
-        // ย่อ/ขยายให้ตัวกระทะ (ด้านแคบ) กว้าง WokBowlDiameter
+        // โมเดลใหม่จาก Blender ขนาดจริงอยู่แล้ว (ตัวกระทะ ~32 ซม.) จึงไม่ย่อขยาย
+        // ย่อ/ขยายเฉพาะโมเดลที่ขนาดเพี้ยนจากของจริงมาก ให้ตัวกระทะ (ด้านแคบ) กว้าง WokBowlDiameter
         verts = WorldVertices(wok);
         b = Encapsulate(verts);
         float bowl = Mathf.Max(0.01f, b.size.z);
-        wok.transform.localScale *= WokBowlDiameter / bowl;
+        if (bowl < 0.26f || bowl > 0.40f) wok.transform.localScale *= WokBowlDiameter / bowl;
 
         // ศูนย์กลางตัวกระทะ = ฝั่งตรงข้ามด้าม (min X) + รัศมี · ก้นวางบนหัวเตา
         verts = WorldVertices(wok);
         b = Encapsulate(verts);
-        Vector3 bowlCenterBottom = new(b.min.x + WokBowlDiameter / 2f, b.min.y, b.center.z);
+        Vector3 bowlCenterBottom = new(b.min.x + b.size.z / 2f, b.min.y, b.center.z);
         Vector3 target = new(stove.center.x, stove.max.y, stove.center.z);
         wok.transform.position += target - bowlCenterBottom;
 

@@ -14,6 +14,7 @@ using UnityEngine.SceneManagement;
 // - วาง RaisedBed_<ชื่อ> ในกลุ่ม Garden_Blockout/RaisedBeds ที่ตำแหน่งเดิม บนผิวพื้นสวน มี MeshCollider ให้ Ray ลงดิน
 // - ยกกล่องผักตกแต่ง (<ชื่อ>_Box) ให้ตั้งบนดินแปลงใหม่
 // - จากนั้นรัน Setup Chili Plants + Setup Krapow Bushes + Setup Garden Veggies ซ้ำ ให้ต้นไม้ลงดินระดับใหม่
+// - แปลงที่มี Garden/SM_RaisedBed_<ชื่อ>.fbx (ทำใน Blender ขนาดจริง) ใช้ FBX แทน + วางป้าย SM_Sign_<ชื่อ>.fbx ถ้ามี
 // รันซ้ำได้: ลบ RaisedBeds เดิมแล้วสร้างใหม่ · Mesh/วัสดุถูกเขียนทับ (GUID เดิม)
 public static class M1GardenBedSetupEditor
 {
@@ -22,6 +23,10 @@ public static class M1GardenBedSetupEditor
     private const string DataPath = ModelFolder + "/GardenBedModels.json";
     private const string TemplateMaterialPath = "Assets/Gameplay/Prefabs/Stations/M1_Wood.mat";
     private const string RootName = "RaisedBeds";
+    // แปลงที่สร้างใหม่ใน Blender ขนาดจริง: SM_RaisedBed_<ชื่อ>.fbx (+ ป้ายชื่อแยกชิ้น SM_Sign_<ชื่อ>.fbx) ใช้แทน Mesh จาก JSON
+    private const string BlenderBedFolder = ModelFolder + "/Garden";
+    // ตำแหน่งป้ายในแกนของแปลง (เมตร): ปักในดินฝั่ง +Z ของแปลง ตัวหนังสือหันไป +Z
+    private static readonly Vector3 SignOffset = new Vector3(0f, 0.10f, 0.50f);
 
     // แบบสันดินของแต่ละแปลง (ชื่อลูกของ GardenBase)
     private static readonly Dictionary<string, string> BedKinds = new Dictionary<string, string>
@@ -113,10 +118,13 @@ public static class M1GardenBedSetupEditor
             go.transform.SetParent(root.transform, true);
             go.transform.SetPositionAndRotation(new Vector3(b.center.x, groundY, b.center.z), Quaternion.Euler(0f, yaw, 0f));
             go.transform.localScale = Vector3.one;
-            go.AddComponent<MeshFilter>().sharedMesh = meshes[kind];
-            go.AddComponent<MeshRenderer>().sharedMaterials = materials;
-            go.AddComponent<MeshCollider>().sharedMesh = meshes[kind];
-            go.isStatic = true;
+            if (!AttachBlenderBed(go.transform, key))
+            {
+                go.AddComponent<MeshFilter>().sharedMesh = meshes[kind];
+                go.AddComponent<MeshRenderer>().sharedMaterials = materials;
+                go.AddComponent<MeshCollider>().sharedMesh = meshes[kind];
+                go.isStatic = true;
+            }
             made++;
 
             // กล่องผักตกแต่งของแปลงนี้ (ถ้ามี) ยกให้ตั้งบนดิน
@@ -192,5 +200,78 @@ public static class M1GardenBedSetupEditor
         if (isNew) AssetDatabase.CreateAsset(material, path);
         else EditorUtility.SetDirty(material);
         return material;
+    }
+
+    // ---------- แปลงจาก Blender (ขนาดจริง) ----------
+    private const string BlenderChildName = "BlenderBed";
+
+    // ใส่โมเดล SM_RaisedBed_<key>.fbx (+ ป้าย SM_Sign_<key>.fbx) เป็นลูกของแปลง · คืน false ถ้าไม่มี FBX
+    private static bool AttachBlenderBed(Transform bed, string key)
+    {
+        var bedFbx = AssetDatabase.LoadAssetAtPath<GameObject>($"{BlenderBedFolder}/SM_RaisedBed_{key}.fbx");
+        if (bedFbx == null) return false;
+
+        Transform old = bed.Find(BlenderChildName);
+        if (old != null) Undo.DestroyObjectImmediate(old.gameObject);
+
+        var holder = new GameObject(BlenderChildName);
+        Undo.RegisterCreatedObjectUndo(holder, "แปลงจาก Blender");
+        holder.transform.SetParent(bed, false);
+
+        var model = (GameObject)PrefabUtility.InstantiatePrefab(bedFbx);
+        model.transform.SetParent(holder.transform, false);
+        foreach (MeshFilter mf in model.GetComponentsInChildren<MeshFilter>(true))
+        {
+            mf.gameObject.AddComponent<MeshCollider>().sharedMesh = mf.sharedMesh;
+        }
+
+        var signFbx = AssetDatabase.LoadAssetAtPath<GameObject>($"{BlenderBedFolder}/SM_Sign_{key}.fbx");
+        if (signFbx != null)
+        {
+            var sign = (GameObject)PrefabUtility.InstantiatePrefab(signFbx);
+            sign.transform.SetParent(holder.transform, false);
+            sign.transform.localPosition = SignOffset;
+        }
+
+        foreach (Transform t in holder.GetComponentsInChildren<Transform>(true)) t.gameObject.isStatic = true;
+        return true;
+    }
+
+    // เปลี่ยนแปลงที่มีอยู่แล้วในฉาก (RaisedBed_<ชื่อ>) เป็นโมเดล Blender โดยไม่ต้องมี GardenBase
+    // ซ่อน Mesh/Collider เดิมของแปลง (ไม่ลบ) แล้วใส่โมเดลใหม่เป็นลูก · รันซ้ำได้
+    [MenuItem("Tools/Cookverse Thai/M1/Apply Blender Garden Beds (Active Scene)")]
+    public static void ApplyBlenderBeds()
+    {
+        if (EditorApplication.isPlaying)
+        {
+            Debug.LogError("[แปลงผัก] หยุด Play ก่อน");
+            return;
+        }
+
+        Scene scene = SceneManager.GetActiveScene();
+        var beds = scene.GetRootGameObjects()
+            .SelectMany(g => g.GetComponentsInChildren<Transform>(true))
+            .Where(t => t.name.Trim().StartsWith("RaisedBed_"))
+            .ToList();
+
+        var done = new List<string>();
+        foreach (Transform bed in beds)
+        {
+            string key = bed.name.Trim().Substring("RaisedBed_".Length);
+            if (AssetDatabase.LoadAssetAtPath<GameObject>($"{BlenderBedFolder}/SM_RaisedBed_{key}.fbx") == null) continue;
+
+            var r = bed.GetComponent<MeshRenderer>();
+            if (r != null) { Undo.RecordObject(r, "ซ่อนแปลงเดิม"); r.enabled = false; }
+            foreach (Collider c in bed.GetComponents<Collider>()) { Undo.RecordObject(c, "ปิด Collider แปลงเดิม"); c.enabled = false; }
+
+            AttachBlenderBed(bed, key);
+            done.Add(key);
+        }
+
+        Physics.SyncTransforms();
+        EditorSceneManager.MarkSceneDirty(scene);
+        Debug.Log(done.Count > 0
+            ? $"[แปลงผัก] ใส่แปลงจาก Blender {done.Count} แปลง: {string.Join(", ", done)} · รัน Setup Krapow Bushes ต่อให้ต้นลงดินระดับใหม่"
+            : $"[แปลงผัก] ไม่พบ RaisedBed_<ชื่อ> ที่มี {BlenderBedFolder}/SM_RaisedBed_<ชื่อ>.fbx ในฉาก {scene.name}");
     }
 }

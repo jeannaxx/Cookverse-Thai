@@ -5,7 +5,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// M5: นำเข้าโมเดลครัวจาก Meshy แล้ววางทับของเดิมในฉาก (ของเดิมไม่ถูกลบ แค่ซ่อน Renderer — Collider/สคริปต์ยังทำงาน)
+// M5: นำเข้าโมเดลครัว (Meshy เก่าแบบ texture / Blender ใหม่แบบสีล้วน MAT_*) แล้ววางทับของเดิมในฉาก (ของเดิมไม่ถูกลบ แค่ซ่อน Renderer — Collider/สคริปต์ยังทำงาน)
 // 1) Build Kitchen Prefabs  : ตั้งค่า FBX + Texture 1024 + Material URP + Prefab (จุดหมุนอยู่กลางฐาน)
 // 2) Dress Kitchen (Scene)  : วางโมเดลตามชื่อวัตถุในฉากที่เปิดอยู่ (MainVR / GameplayTest_M1)
 // 3) Undress Kitchen        : ถอดโมเดลออก คืน Renderer เดิม
@@ -86,6 +86,9 @@ public static class M5KitchenModelsEditor
                 continue;
             }
 
+            // มี {n}_Base.png = โมเดลเก่าแบบ texture เดียว · ไม่มี = โมเดลใหม่จาก Blender ที่ใช้สีล้วนตามวัสดุ MAT_* ใน FBX
+            bool textured = AssetImporter.GetAtPath(texPath) is TextureImporter;
+
             if (AssetImporter.GetAtPath(texPath) is TextureImporter ti)
             {
                 ti.maxTextureSize = 1024;
@@ -97,7 +100,9 @@ public static class M5KitchenModelsEditor
 
             if (AssetImporter.GetAtPath(fbxPath) is ModelImporter mi)
             {
-                mi.materialImportMode = ModelImporterMaterialImportMode.None;
+                mi.materialImportMode = textured
+                    ? ModelImporterMaterialImportMode.None
+                    : ModelImporterMaterialImportMode.ImportViaMaterialDescription;
                 mi.importAnimation = false;
                 mi.importCameras = false;
                 mi.importLights = false;
@@ -106,23 +111,27 @@ public static class M5KitchenModelsEditor
                 mi.SaveAndReimport();
             }
 
-            string matPath = $"{Root}/{n}/{n}_Mat.mat";
-            var mat = AssetDatabase.LoadAssetAtPath<Material>(matPath);
-            if (mat == null)
+            Material mat = null;
+            if (textured)
             {
-                mat = new Material(lit);
-                AssetDatabase.CreateAsset(mat, matPath);
-            }
+                string matPath = $"{Root}/{n}/{n}_Mat.mat";
+                mat = AssetDatabase.LoadAssetAtPath<Material>(matPath);
+                if (mat == null)
+                {
+                    mat = new Material(lit);
+                    AssetDatabase.CreateAsset(mat, matPath);
+                }
 
-            var tex = AssetDatabase.LoadAssetAtPath<Texture2D>(texPath);
-            mat.shader = lit;
-            mat.SetTexture("_BaseMap", tex);
-            mat.mainTexture = tex;
-            mat.SetColor("_BaseColor", Color.white);
-            mat.SetFloat("_Metallic", 0f);
-            mat.SetFloat("_Smoothness", 0.3f);
-            mat.enableInstancing = true;
-            EditorUtility.SetDirty(mat);
+                var tex = AssetDatabase.LoadAssetAtPath<Texture2D>(texPath);
+                mat.shader = lit;
+                mat.SetTexture("_BaseMap", tex);
+                mat.mainTexture = tex;
+                mat.SetColor("_BaseColor", Color.white);
+                mat.SetFloat("_Metallic", 0f);
+                mat.SetFloat("_Smoothness", 0.3f);
+                mat.enableInstancing = true;
+                EditorUtility.SetDirty(mat);
+            }
 
             var fbx = AssetDatabase.LoadAssetAtPath<GameObject>(fbxPath);
             var root = new GameObject(n);
@@ -131,7 +140,9 @@ public static class M5KitchenModelsEditor
             int tris = 0;
             foreach (var r in model.GetComponentsInChildren<Renderer>(true))
             {
-                r.sharedMaterials = Enumerable.Repeat(mat, Mathf.Max(1, r.sharedMaterials.Length)).ToArray();
+                r.sharedMaterials = textured
+                    ? Enumerable.Repeat(mat, Mathf.Max(1, r.sharedMaterials.Length)).ToArray()
+                    : r.sharedMaterials.Select(m => FlatMaterial(m, $"{Root}/{n}", lit)).ToArray();
             }
 
             foreach (var mf in model.GetComponentsInChildren<MeshFilter>(true))
@@ -154,6 +165,57 @@ public static class M5KitchenModelsEditor
 
         AssetDatabase.SaveAssets();
         Debug.Log($"[ครัว] สร้าง Prefab {built} ชิ้น → {PrefabDir}\n" + string.Join("\n", report));
+    }
+
+    // สร้าง/อัปเดตวัสดุ URP Lit เป็นไฟล์ .mat ข้าง FBX ตามชื่อวัสดุใน FBX (MAT_*) โดยคัดลอกสีมา
+    // ค่าโลหะ/ความเงาเดาจากชื่อ (Steel/Metal = โลหะ · Glass = เงา) เพราะ FBX จาก Blender ส่งค่าพวกนี้มาไม่ครบ
+    private static Material FlatMaterial(Material src, string dir, Shader lit)
+    {
+        if (src == null)
+        {
+            return null;
+        }
+
+        string name = src.name.Replace(" (Instance)", "");
+        string path = $"{dir}/{name}.mat";
+        var m = AssetDatabase.LoadAssetAtPath<Material>(path);
+        if (m == null)
+        {
+            m = new Material(lit);
+            AssetDatabase.CreateAsset(m, path);
+        }
+
+        Color c = src.HasProperty("_BaseColor") ? src.GetColor("_BaseColor")
+            : src.HasProperty("_Color") ? src.color : Color.white;
+        bool metal = name.Contains("Steel") || name.Contains("Metal");
+        bool glass = name.Contains("Glass");
+
+        m.shader = lit;
+        m.SetTexture("_BaseMap", null);
+        m.SetColor("_BaseColor", c);
+        m.SetFloat("_Metallic", metal ? 0.85f : 0f);
+        m.SetFloat("_Smoothness", glass ? 0.9f : metal ? 0.55f : 0.35f);
+
+        bool transparent = c.a < 0.99f;
+        m.SetFloat("_Surface", transparent ? 1f : 0f);
+        m.SetFloat("_Blend", 0f);
+        m.SetFloat("_SrcBlend", transparent ? (float)UnityEngine.Rendering.BlendMode.SrcAlpha : (float)UnityEngine.Rendering.BlendMode.One);
+        m.SetFloat("_DstBlend", transparent ? (float)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha : (float)UnityEngine.Rendering.BlendMode.Zero);
+        m.SetFloat("_ZWrite", transparent ? 0f : 1f);
+        m.SetOverrideTag("RenderType", transparent ? "Transparent" : "Opaque");
+        m.renderQueue = transparent ? (int)UnityEngine.Rendering.RenderQueue.Transparent : -1;
+        if (transparent)
+        {
+            m.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
+        }
+        else
+        {
+            m.DisableKeyword("_SURFACE_TYPE_TRANSPARENT");
+        }
+
+        m.enableInstancing = true;
+        EditorUtility.SetDirty(m);
+        return m;
     }
 
     // ---------------------------------------------------------------- 2) Dress
@@ -263,7 +325,9 @@ public static class M5KitchenModelsEditor
             Bounds mb = LocalBounds(go.transform, go.GetComponentsInChildren<Renderer>(true));
             List<Vector3> verts = VertsInRoot(go.transform);
             go.transform.SetParent(target, false);
-            Place(go.transform, target, box, mb, s, verts);
+            // โมเดลใหม่จาก Blender (ไม่มี _Base.png) ขนาดจริงอยู่แล้ว → วางสเกล 1 ไม่ยืดตามกล่อง blockout
+            bool realScale = AssetDatabase.LoadAssetAtPath<Texture2D>($"{Root}/{s.model}/{s.model}_Base.png") == null;
+            Place(go.transform, target, box, mb, s, verts, realScale);
             if (s.fit == Fit.InMortar)
             {
                 // เอียงพิงขอบครก (หมุนรอบจุดกลางกล่อง ในแกนของ target)
@@ -340,7 +404,7 @@ public static class M5KitchenModelsEditor
 
     // ---------------------------------------------------------------- วางให้พอดีกล่อง
 
-    private static void Place(Transform model, Transform target, Bounds box, Bounds mb, Slot s, List<Vector3> verts)
+    private static void Place(Transform model, Transform target, Bounds box, Bounds mb, Slot s, List<Vector3> verts, bool realScale = false)
     {
         Vector3 ms = mb.size;
         Vector3 ts = box.size;
@@ -422,6 +486,10 @@ public static class M5KitchenModelsEditor
         }
 
         k2 *= s.fill;
+        if (realScale)
+        {
+            k2 = 1f;
+        }
 
         Vector3 anchorModel = s.fit != Fit.Counter && s.fit != Fit.OnTop ? mb.center : new Vector3(mb.center.x, mb.min.y, mb.center.z);
         Vector3 anchorBox = s.fit != Fit.Counter && s.fit != Fit.OnTop ? box.center : new Vector3(box.center.x, box.min.y, box.center.z);
