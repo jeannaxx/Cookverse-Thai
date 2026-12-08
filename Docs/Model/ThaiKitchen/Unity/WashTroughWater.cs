@@ -4,7 +4,7 @@ using UnityEngine;
 // เติมน้ำได้ด้วยขัน (DipperPour เรียก AddWater) · น้ำต่ำกว่า minLevelToWash = ล้างผักไม่ได้
 // ใช้คู่กับ StationZone (action = Wash) ที่มีอยู่แล้ว: สคริปต์นี้แค่เปิด/ปิด collider ของโซนล้างตามระดับน้ำ
 // (ห้ามปิดแค่ตัว component เพราะ Unity ยังส่ง OnTrigger ให้ MonoBehaviour ที่ถูกปิดอยู่)
-public class WashTroughWater : MonoBehaviour
+public class WashTroughWater : WaterReceiver
 {
     [Header("Water surface (SM_TK_WashTrough_Water)")]
     public Transform waterSurface;
@@ -47,7 +47,7 @@ public class WashTroughWater : MonoBehaviour
     }
 
     // เรียกจาก DipperPour ตอนเทน้ำลงราง (amount = สัดส่วนของรางเต็ม 0..1)
-    public void AddWater(float amount)
+    public override void AddWater(float amount)
     {
         if (amount <= 0f) return;
         level = Mathf.Min(1f, level + amount);
