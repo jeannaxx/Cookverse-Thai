@@ -118,5 +118,8 @@ InitTestScene*.unity*
 # M5: ไฟล์ต้นฉบับ Meshy (ของที่ใช้จริงอยู่ใน Assets/XR-Web/Art/Kitchen)
 Docs/Model/Kitchen/
 
-# Local Netlify folder
-.netlify
+# Thai house art: renders and local backups are regenerable / kept locally only
+Docs/Model/ThaiKitchen/Renders/
+Docs/Model/ThaiKitchen/Backup/
+# Netlify was a trial (hosting is Cloudflare)
+.netlify/

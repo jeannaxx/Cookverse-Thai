@@ -1,0 +1,539 @@
+fileFormatVersion: 2
+guid: 183cf3aacec8e4ad49acaa83dc8ff477
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_Pilot_CarbonSteel__Wok
+    second: {fileID: 2100000, guid: 72fa651818d314a538d8fee99ee6fda4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_Pilot_HandleWood
+    second: {fileID: 2100000, guid: 10fed0ebb9fb0427ba2fb5ce95208f10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_Pilot_Stainless__Ladle
+    second: {fileID: 2100000, guid: a7728c701617f41919f66757a8939855, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Aluminium
+    second: {fileID: 2100000, guid: be487f4c483084da198d669720e0baa2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Bamboo
+    second: {fileID: 2100000, guid: 7dd95722e418946379edd5b9acc60095, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_BananaLeaf
+    second: {fileID: 2100000, guid: fb2c1cf9193764fc99d7a852825a9c8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_BlanketRed
+    second: {fileID: 2100000, guid: 30778ea5ae3a24155b4fe23cc3ccb1a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CarpetFloral
+    second: {fileID: 2100000, guid: e76c2ecfde8c340149ff51466b181c41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Carpet__Hall_Furniture
+    second: {fileID: 2100000, guid: 53efe85599d95439d843bb1d96d36734, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Charcoal
+    second: {fileID: 2100000, guid: 8e4cd6d0952c2445090e6bb16dce186c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_ClaySooty__ClayPot
+    second: {fileID: 2100000, guid: b493dd3b467da469e9caf36458feeaed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CoalGlow
+    second: {fileID: 2100000, guid: 31009651d05074de1aafa4f1db9d5e4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Black
+    second: {fileID: 2100000, guid: d3345216c4d1d4251a2c95cd10e04746, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Blue
+    second: {fileID: 2100000, guid: 17391fbdf1ef4490e8c4993b26251e11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Brown
+    second: {fileID: 2100000, guid: a2a7ac27c52fa430483c55bab8f842fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Brown2
+    second: {fileID: 2100000, guid: 8f69ad8030f35463da3d2810f7acea86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_DarkGreen
+    second: {fileID: 2100000, guid: 345d03d4721d94b838af25e923569f5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Gold
+    second: {fileID: 2100000, guid: 622c6534bfe4d4f5497d0d52441ea3cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Green
+    second: {fileID: 2100000, guid: 16449eedc53e343b6839933b4c814e42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Navy
+    second: {fileID: 2100000, guid: 464bffd242cbf4720a05a4bd2ce9b743, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Orange
+    second: {fileID: 2100000, guid: 8deab8909c355424cbdfd0e845c8e4e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Red
+    second: {fileID: 2100000, guid: 7f31da07c59b4490aac6489c94649dd2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Wood
+    second: {fileID: 2100000, guid: dbf261d37707d4986b7d7396173dc948, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Cap_Yellow
+    second: {fileID: 2100000, guid: 5c7c6e8e046814f35bbfeb61d3112d75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_ChiliFlakes
+    second: {fileID: 2100000, guid: 53d433fbbc4fb4291aa10258a065bd5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_ChiliPaste
+    second: {fileID: 2100000, guid: 6b33dcae37cb740c284f5934e7b3190b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_CurryGreen
+    second: {fileID: 2100000, guid: 38749f03b40f442308ef1c0e5a272af8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_CurryKhaoSoi
+    second: {fileID: 2100000, guid: 288bb4bdccf0049459d6d0821fcccfb2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_CurryMassaman
+    second: {fileID: 2100000, guid: e894e92b6610d446d8a5f0757abe3ee7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_FriedGarlic
+    second: {fileID: 2100000, guid: c8825695db12d445aa38f3dc39910459, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_GlassAmber
+    second: {fileID: 2100000, guid: fb7f035e14237459192aea2479a68656, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_GlassClear
+    second: {fileID: 2100000, guid: fde03752b577e40d38b0c13668ab0af9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_GlassDark
+    second: {fileID: 2100000, guid: dfd51f03655f84b4787f1cf80135b6a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_GlassSoyLight
+    second: {fileID: 2100000, guid: 67c510a58c1d047bb8ed1798ecb5e4d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_GlassTamarind
+    second: {fileID: 2100000, guid: aee4c4a14051d43ffbdf27a33d367194, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_MSG
+    second: {fileID: 2100000, guid: 3e952b742f63c4fbb8180e4afe49ed6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_PalmSugar
+    second: {fileID: 2100000, guid: 8f1f8b2b064fe47799f7c1c5f7adc0e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Pepper
+    second: {fileID: 2100000, guid: b63c6aeadef04485db10083a62b0ae10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_PlasticClear
+    second: {fileID: 2100000, guid: e6fb8af3becc14835a24e7683b24350e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_PlasticOil
+    second: {fileID: 2100000, guid: 39519c652ad0342bba935914de8c4107, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_PlasticWhite
+    second: {fileID: 2100000, guid: a69f7c5c7c779434c80c542cdf5e16ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_RoastedRice
+    second: {fileID: 2100000, guid: 56f017ee644284988b71c20cd654109a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Salt
+    second: {fileID: 2100000, guid: bcbf94877670e4ea39d9834cf7292861, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Cond_Sugar
+    second: {fileID: 2100000, guid: 4ab8d49a49a054109ac4fcd784a3ecad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CondimentLabels
+    second: {fileID: 2100000, guid: 77a5886ac822045ef870b27408b43741, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CondimentLabels2
+    second: {fileID: 2100000, guid: 69d72888cd9cb4c7c87c78b37f013ae5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CondimentLabels3
+    second: {fileID: 2100000, guid: 1d56af1e4ac2a4481895801708abb358, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Curtain
+    second: {fileID: 2100000, guid: cd34aa6dc309942e1a9379d7b024516a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CushionStripe__Bed_Chairs
+    second: {fileID: 2100000, guid: 33a2549eaef9c46ae8ad97157143e8bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CushionStripe__Hall_Cushions
+    second: {fileID: 2100000, guid: fa8de63c99afe493cbedb0dbc3c57367, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CushionStripe__Hall_Furniture
+    second: {fileID: 2100000, guid: d9e7e60ea42dc45f683293f5d1fad532, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_EnamelWhite
+    second: {fileID: 2100000, guid: eef9c6bba4d9243fdb6f058c2eb625e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_FanBlade
+    second: {fileID: 2100000, guid: 70e97800221474f898639a1f8abfeae2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_FanBody
+    second: {fileID: 2100000, guid: aa465f5345af3407b8fac082eb09c4fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_FanChrome
+    second: {fileID: 2100000, guid: 91e83b36bf77740bf818965b545254f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_FanDark
+    second: {fileID: 2100000, guid: 37ffa88d64d634530b9e08e4c42b5be4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Flame
+    second: {fileID: 2100000, guid: 88d309fd51a614e0083f57ab0835c8fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GarlandFlower
+    second: {fileID: 2100000, guid: ab1764077ab40428c8590720789582cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GarlandString
+    second: {fileID: 2100000, guid: 3c47cbb104d554e08b6d8cbe1714daf6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Gold
+    second: {fileID: 2100000, guid: 80ad53ac3d0a04dc593c51465877a339, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GrillIron
+    second: {fileID: 2100000, guid: a61549af685714b538ff9ff4fa4d3064, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_JarGlaze__Bed_LampVase
+    second: {fileID: 2100000, guid: 4c15e86dd219a455aadc25091d42ca5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_JarGlaze__ClayJars
+    second: {fileID: 2100000, guid: d50253e18a5254bada4104b2217f419d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_JarGlaze__Hall_Decor
+    second: {fileID: 2100000, guid: 58bb235d9b46545fda042a92938ce990, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_JarGlaze__WaterJar
+    second: {fileID: 2100000, guid: ec0db2a68def44e8d86ef504e60dbccf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Jasmine
+    second: {fileID: 2100000, guid: e3707cb8777704257b791552286848c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_LanternGlass
+    second: {fileID: 2100000, guid: 7e67e2946fb2e4300acc1ab6053d66ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Marigold__Hall_Decor
+    second: {fileID: 2100000, guid: eeecb9eae33304c22b18e1ba9c7f40ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_MortarWood
+    second: {fileID: 2100000, guid: 3edc884e8f29e4f6fa77716a2db42866, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_OldWoodDark
+    second: {fileID: 2100000, guid: fc5782b6b57054b2b811ab8305fc00be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_PillowWhite
+    second: {fileID: 2100000, guid: e78cb558274c4498c97a6758c86dc791, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_PlantLeaf
+    second: {fileID: 2100000, guid: 31e6c843e51874cfeb288710dccd15ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_RoosterBowl
+    second: {fileID: 2100000, guid: 16ef7337fb16e46ccbffd6888ce5a129, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_RoosterPlate
+    second: {fileID: 2100000, guid: 2db945f224368413a94f19ce553f5003, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_SheetWhite
+    second: {fileID: 2100000, guid: 2c3b1d0c0976c4ebfaa71d37185ad809, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_SlotDark
+    second: {fileID: 2100000, guid: 14cd04d22638d436b8d3862a4ce26f95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Terracotta__AngLoStove_01
+    second: {fileID: 2100000, guid: 3952bccc0e62f464396bcad376b200ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Terracotta__ClayJars
+    second: {fileID: 2100000, guid: d78d87c94321d497ebe9123528f33ead, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Terracotta__Hall_Plants
+    second: {fileID: 2100000, guid: adb8609c2cba54e7fa146b4b8c189834, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Timber
+    second: {fileID: 2100000, guid: df020dc7fd6094c3e8e82c39c09a896a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_TinBand__AngLoStove_01
+    second: {fileID: 2100000, guid: ba1ab96f999d44d7995d1c1bc900f047, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_TinBand__Bed_LampVase
+    second: {fileID: 2100000, guid: 28054598e7bd74c59895a3b764568666, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_TinBand__Dipper
+    second: {fileID: 2100000, guid: 1ba83255144234904a8df9ca7c37a043, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_TinBand__Hall_Lanterns
+    second: {fileID: 2100000, guid: ed50d8d68f2db44399f5675e9c9e214d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_TinBand__Lantern
+    second: {fileID: 2100000, guid: 511af0b210e4b47d1b55f6e95583399e, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

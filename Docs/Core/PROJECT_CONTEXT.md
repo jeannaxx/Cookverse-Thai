@@ -80,6 +80,7 @@ Cookverse Thai เป็นระบบจำลองการเรียน�
 |---|---|
 | `Assets/Scenes/MainVR.unity` | ฉากหลัก มีบ้าน ครัว สวน และ XR Rig ใช้สำหรับเดโมและ Build |
 | `Assets/Scenes/GameplayTest_M1.unity` | ฉากทดลองระบบ Gameplay แต่ละส่วนก่อนย้ายเข้า `MainVR` |
+| `Assets/Scenes/ThaiHouse_Test.unity` | (M5) ฉากดูบ้านไทยจริงจาก Blender · บ้านใช้ผ่าน `Assets/XR-Web/Art/ThaiHouse/ThaiHouse.prefab` (M5 แก้ prefab, M1 วางลงฉากครั้งเดียวด้วยเมนู Put Thai House In Scene) |
 
 ระบบใหม่ให้ทดลองใน `GameplayTest_M1` ก่อน แล้วย้ายเข้า `MainVR` ในรูป Prefab ห้ามคัดลอกทั้งฉากทดลองไปทับ `MainVR`
 
@@ -127,6 +128,7 @@ Assets/XR-Web
 |---|---|
 | `feature/gameplay-content-ui` | **branch ทำงานหลัก** ทั้งระบบ Gameplay และการรวมเข้า `MainVR` |
 | `feature/xr-webxr-integration` | **M5**: XR / WebXR / แว่น (`Assets/XR-Web/`, WebXR Build) · ใช้แทน `feature/webxr` ตั้งแต่ 2 พ.ย. 2026 · merge กับ `feature/gameplay-content-ui` ผ่าน `develop` เป็นระยะ |
+| `feature/thai-house-art` | งานโมเดล/ศิลป์บ้านไทยและครัว (`Docs/Model/ThaiKitchen/HouseThai.blend`, texture, `UNITY_TODO.md`) · แตกจาก `feature/xr-webxr-integration` 1 ธ.ค. 2026 · รวมเข้า `develop` ตอนนำโมเดลเข้า Unity (ภาคเรียนที่ 2) |
 | `develop` | merge เข้ามาทุกครั้งที่ระบบหนึ่งผ่านการทดสอบ |
 | `main` | เฉพาะเวอร์ชันที่พร้อมนำเสนอ |
 | `legacy` | โปรเจกต์ก่อนเปลี่ยนมาใช้ VR Template เก็บไว้อ้างอิงเท่านั้น |
