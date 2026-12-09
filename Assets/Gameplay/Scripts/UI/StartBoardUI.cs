@@ -23,6 +23,10 @@ public class StartBoardUI : MonoBehaviour
     [SerializeField] private SessionManager sessionManager;
     [SerializeField] private MenuDefinition[] menus;
     [SerializeField] private bool showOnStart = true;
+    [Tooltip("ใส่ menuId = ข้ามหน้าเลือกเมนู ใช้เมนูนี้เลย (ตอนนี้ทำแค่ผัดกะเพรา) · ว่าง = แสดงหน้าเลือกเมนู")]
+    [SerializeField] private string onlyMenuId = MenuCatalog.KrapowChickenId;
+    [Tooltip("เมนูเดียว: ข้ามหน้าใส่ชื่อด้วย ใช้ชื่อนี้แทน (ว่าง = ให้พิมพ์ชื่อ)")]
+    [SerializeField] private string autoPlayerName = "player";
     [SerializeField, Min(0.3f)] private float distance = 1.0f;
     [SerializeField] private float heightOffset = -0.1f;
     [SerializeField] private Color backgroundColor = new(0.08f, 0.07f, 0.06f, 0.9f);
@@ -64,6 +68,15 @@ public class StartBoardUI : MonoBehaviour
         if (!showOnStart) yield break;
         // รอกล้อง/ตำแหน่งหัวในแว่นพร้อมก่อนวางกระดาน
         yield return new WaitForSeconds(0.6f);
+
+        // เมนูเดียว + ไม่ต้องพิมพ์ชื่อ: ไม่เปิดกระดานเลย เริ่มเล่นทันที
+        if (SingleMenu != null && IsValidName(autoPlayerName))
+        {
+            if (!IsValidName(ActionLog.PlayerName)) ActionLog.PlayerName = autoPlayerName;
+            playerName = ActionLog.PlayerName;
+            SelectMenu(SingleMenu);
+            yield break;
+        }
         Open(!string.IsNullOrEmpty(ActionLog.PlayerName));
     }
 
@@ -74,6 +87,12 @@ public class StartBoardUI : MonoBehaviour
     {
         IgnorePlayerBody();
         if (!string.IsNullOrEmpty(ActionLog.PlayerName)) playerName = ActionLog.PlayerName;
+        // เมนูเดียว + มีชื่อแล้ว (กดเล่นใหม่): เริ่มรอบใหม่เลย ไม่ต้องเปิดกระดาน
+        if (toMenuPage && IsValidName(playerName) && SingleMenu != null)
+        {
+            SelectMenu(SingleMenu);
+            return;
+        }
         ShowPage(toMenuPage && IsValidName(playerName));
         PlaceInFrontOfPlayer();
         board.SetActive(true);
@@ -134,13 +153,17 @@ public class StartBoardUI : MonoBehaviour
         ActionLog.Record(ActionLog.Actions.PlayerNamed, objectiveManager != null ? objectiveManager.CurrentStepId : "",
             value: playerName);
         Debug.Log($"[กระดานเริ่ม] ผู้เล่น: {playerName}", this);
-        ShowPage(true);
+        if (SingleMenu != null) SelectMenu(SingleMenu);   // ข้ามหน้าเลือกเมนู
+        else ShowPage(true);
     }
 
     // ---------- หน้าเลือกเมนู ----------
 
     public IReadOnlyList<MenuDefinition> Menus =>
         menus != null && menus.Length > 0 && menus.All(m => m != null) ? menus : MenuCatalog.All();
+
+    private MenuDefinition SingleMenu =>
+        string.IsNullOrEmpty(onlyMenuId) ? null : Menus.FirstOrDefault(m => m.menuId == onlyMenuId);
 
     public void SelectMenu(MenuDefinition menu)
     {

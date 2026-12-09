@@ -38,7 +38,17 @@ public class M5ThaiHouseImport : AssetPostprocessor
         mi.addCollider = file == "SM_TK_Ground" || file == "SM_TK_Structure";
 
         // ไก่ในลานเป็น skinned mesh: rig แบบ Generic ไม่ต้องมีคลิป (ไก่ที่เดินได้ใช้ FBX แยกใน Chicken/)
-        if (file == "SM_TK_Yard")
+        if (file.StartsWith("SK_Chicken_"))
+        {
+            // ไก่ที่ขยับได้ (Chicken/SK_Chicken_Hen/Rooster.fbx): Generic + คลิป Idle/Walk/Peck
+            mi.animationType = ModelImporterAnimationType.Generic;
+            mi.avatarSetup = ModelImporterAvatarSetup.CreateFromThisModel;
+            mi.importAnimation = true;
+            // โครงกระดูกที่มีท่า: ไม่ bake แกน (bake แล้วท่าจิกกลายเป็นนอนราบ) ปล่อยให้ราก FBX หมุน -90° X ตามปกติ
+            // ตอนวางในฉากจึงห่อด้วย GameObject แม่ (ดู M5ThaiHouseSceneEditor.AddChickens)
+            mi.bakeAxisConversion = false;
+        }
+        else if (file == "SM_TK_Yard")
         {
             mi.animationType = ModelImporterAnimationType.Generic;
             mi.importAnimation = false;
@@ -48,6 +58,25 @@ public class M5ThaiHouseImport : AssetPostprocessor
             mi.animationType = ModelImporterAnimationType.None;
             mi.importAnimation = false;
         }
+    }
+
+    // คลิปไก่จาก Blender ชื่อแบบ "ARM_Chicken_Hen|AN_Chicken_Walk" → ตั้งชื่อสั้น Idle/Walk/Peck, Idle กับ Walk วนซ้ำ
+    void OnPreprocessAnimation()
+    {
+        if (!InRoot(assetPath)) return;
+        string file = System.IO.Path.GetFileNameWithoutExtension(assetPath);
+        if (!file.StartsWith("SK_Chicken_")) return;
+        var mi = (ModelImporter)assetImporter;
+        var clips = mi.defaultClipAnimations;
+        if (clips == null || clips.Length == 0) return;
+        foreach (var c in clips)
+        {
+            string n = c.takeName;
+            if (n.Contains("Idle")) { c.name = "Idle"; c.loopTime = true; }
+            else if (n.Contains("Walk")) { c.name = "Walk"; c.loopTime = true; }
+            else if (n.Contains("Peck")) { c.name = "Peck"; c.loopTime = false; }
+        }
+        mi.clipAnimations = clips;
     }
 
     void OnPreprocessTexture()

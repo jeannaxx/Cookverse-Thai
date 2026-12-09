@@ -847,6 +847,11 @@ public class ObjectiveManager : MonoBehaviour
             ingredient.ResetIngredient();
         }
 
+        foreach (IngredientBasket basket in FindObjectsByType<IngredientBasket>(FindObjectsInactive.Include))
+        {
+            basket.ResetBasket();
+        }
+
         IngredientCollector[] collectors =
             FindObjectsByType<IngredientCollector>(
                 FindObjectsInactive.Include);
