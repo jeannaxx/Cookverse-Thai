@@ -78,11 +78,13 @@ Cookverse Thai เป็นระบบจำลองการเรียน�
 
 | Scene | ใช้ทำอะไร |
 |---|---|
-| `Assets/Scenes/GameplayTest_M1.unity` | **ฉากหลัก** (ฉากเดียวใน Build) มีขั้นตอนเรียน/ภารกิจ และบ้านไทยจริงจาก Blender (`Enivronment/ThaiHouse_Art`) |
-| `Assets/Scenes/ThaiHouse_Test.unity` | ฉากเปล่าไว้ดูโมเดลบ้านไทยอย่างเดียว |
+| `Assets/Scenes/MainVR.unity` | ฉากหลัก มีบ้าน ครัว สวน และ XR Rig ใช้สำหรับเดโมและ Build |
+| `Assets/Scenes/GameplayTest_M1.unity` | ฉากทดลองระบบ Gameplay แต่ละส่วนก่อนย้ายเข้า `MainVR` |
+| `Assets/Scenes/ThaiHouse_Test.unity` | (M5) ฉากดูบ้านไทยจริงจาก Blender · บ้านใช้ผ่าน `Assets/XR-Web/Art/ThaiHouse/ThaiHouse.prefab` (M5 แก้ prefab, M1 วางลงฉากครั้งเดียวด้วยเมนู Put Thai House In Scene) |
 
-ฉาก `MainVR` เดิม (บ้านจำลอง + โมเดลครัว Meshy) ลบแล้วเมื่อ 9 ธ.ค. 2026 เพราะบ้านจริงจาก Blender มาแทน และ Build ใช้ `GameplayTest_M1` อยู่แล้ว (กู้ได้จาก git ถ้าต้องการ)
+ระบบใหม่ให้ทดลองใน `GameplayTest_M1` ก่อน แล้วย้ายเข้า `MainVR` ในรูป Prefab ห้ามคัดลอกทั้งฉากทดลองไปทับ `MainVR`
 
+> หมายเหตุ: มีไฟล์ `Assets/MainVR.unity` ซ้ำอยู่ที่รากโฟลเดอร์ Assets ด้วย ฉากที่ใช้งานจริงคือ `Assets/Scenes/MainVR.unity` ให้ตรวจใน Unity ก่อนลบไฟล์ซ้ำ
 
 ### โครงสร้างไฟล์ Gameplay
 
@@ -124,7 +126,7 @@ Assets/XR-Web
 
 | Branch | การใช้งาน |
 |---|---|
-| `feature/gameplay-content-ui` | **branch ทำงานหลัก** ทั้งระบบ Gameplay และฉากหลัก `GameplayTest_M1` |
+| `feature/gameplay-content-ui` | **branch ทำงานหลัก** ทั้งระบบ Gameplay และการรวมเข้า `MainVR` |
 | `feature/xr-webxr-integration` | **M5**: XR / WebXR / แว่น (`Assets/XR-Web/`, WebXR Build) · ใช้แทน `feature/webxr` ตั้งแต่ 2 พ.ย. 2026 · merge กับ `feature/gameplay-content-ui` ผ่าน `develop` เป็นระยะ |
 | `feature/thai-house-art` | งานโมเดล/ศิลป์บ้านไทยและครัว (`Docs/Model/ThaiKitchen/HouseThai.blend`, texture, `UNITY_TODO.md`) · แตกจาก `feature/xr-webxr-integration` 1 ธ.ค. 2026 · รวมเข้า `develop` ตอนนำโมเดลเข้า Unity (ภาคเรียนที่ 2) |
 | `develop` | merge เข้ามาทุกครั้งที่ระบบหนึ่งผ่านการทดสอบ |
@@ -138,7 +140,7 @@ Assets/XR-Web
 ### เสร็จแล้ว
 
 - **XR Foundation:** เดิน หมุน Teleport หยิบ วาง โยน และ Collider ผนัง
-- **ฉาก `MainVR`:** (ลบแล้ว 9 ธ.ค. 2026) เคยเป็นบ้านเรือนไทยแบบ Blockout ตอนนี้ใช้บ้านจริงจาก Blender ใน `GameplayTest_M1`
+- **ฉาก `MainVR`:** บ้านเรือนไทย หลังคา บันได ชาน สวน และครัวแบบ Blockout ครบทุกโซน พร้อมตำแหน่ง NPC และจุดเกิดผู้เล่น
 - **ภารกิจ (ตารางข้อมูล `ObjectiveManager`):** รับภารกิจ → เก็บสวน (กะเพรา 1 พริก 3) → เก็บครัว (ไก่ 1 กระเทียม 3) → ล้างผัก → หั่น → ผัดไก่จนสุก เล่นจบวงจรใน Simulator แล้ว (24 ต.ค.)
 - **วัตถุดิบในสวน:** ต้นกะเพราบล็อก 6 ต้นหยิบได้ และบล็อกพริกสีแดง 3 ก้อน
 - **ครัว:** ตู้เย็นเปิดได้ · อ่างล้าง (ถือใต้ก๊อก 2 วิ) · เขียง + มีด (สับ 3 ครั้ง) · เตาแก๊สปุ่มบิด 4 ตำแหน่ง · กระทะคำนวณความสุก ดิบ → สุก → ไหม้
