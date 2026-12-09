@@ -45,6 +45,22 @@
 - [ ] ไข่บนพื้น `SM_TK_Egg_01–06` (จุดหมุนกลางฟอง, property `ingredientId=egg`): XR Grab + `IngredientIdentity` id `egg` ใช้กับเมนูไข่ดาว / ไข่เจียว
 - [ ] ประตูรั้วหน้า `SM_TK_YardGate_L/R` (จุดหมุนที่บานพับ, `tk_open_deg` ±95°) สคริปต์เปิด-ปิดใน VR · กันไก่ออก: ใส่ collider ให้รั้วกับประตู (ไก่เดินชนแล้วไม่ทะลุ)
 
+### หมาเฝ้าบ้าน (หมาไทยหลังอาน): ทำใน Blender 8 ธ.ค.
+- โมเดลอยู่ในฉาก `DogRig` ของ `HouseThai.blend` (กลุ่ม `COL_DOG`: `SK_Dog_ThaiRidgeback` ~5.2k สามเหลี่ยม + `ARM_Dog` 28 กระดูก) · สีแดงเข้ม ปากดำ หูตั้งใหญ่ มีอานกลางหลัง (texture `Textures/T_DG_ThaiRidgeback_BC.png` 2K)
+- ในฉากบ้านมีตัววางตำแหน่ง `INST_TK_Dog` (instance ของ `COL_DOG`) ข้างบันไดหน้า (2.9, −7.4): ใน Unity ใช้แค่ตำแหน่ง ไม่ต้อง export ตัวนี้
+- FBX: `Dog/SK_Dog_ThaiRidgeback.fbx` มี 8 คลิป Idle, Walk, Trot, Run (ควบ), Sit, Lie, Sniff, Bark (คลิปอยู่กับที่ ให้ NavMeshAgent เป็นตัวพาเดิน)
+1. [ ] คัดลอก FBX ไปที่ `Assets/XR-Web/Art/Yard/Dog/` + texture `T_DG_ThaiRidgeback_BC.png` · Materials › Extract แล้วใส่ texture ให้ `MAT_DG_Fur`
+2. [ ] **Rig**: Generic, Avatar = Create From This Model · **Animation**: ตั้งชื่อคลิปให้สั้น · ติ๊ก **Loop Time** ทุกคลิปยกเว้น Bark
+3. [ ] สร้าง **Animator Controller** `AC_Dog`: พารามิเตอร์ `Speed` (float), `Pose` (int), `Sniff` (bool), `Bark` (trigger)
+   - สถานะ **Locomotion** = Blend Tree 1D ตาม Speed: Idle 0 · Walk 1.1 · Trot 2.2 · Run 4.5
+   - Locomotion → Sit เมื่อ Pose == 1 · → Lie เมื่อ Pose == 2 · กลับเมื่อ Pose == 0 (Transition Duration ~0.4 วิ ให้ดูเหมือนค่อย ๆ นั่งหรือนอน)
+   - Locomotion ↔ Sniff ตาม bool Sniff · Any State → Bark (trigger) แล้วกลับ Locomotion เมื่อจบคลิป
+4. [ ] ใส่ **NavMeshAgent** (Radius 0.2, Height 0.7) + **`DogWander.cs`** (อยู่ที่ `Docs/Model/ThaiKitchen/Unity/`)
+   - `yardArea` = BoxCollider ครอบลานทั้งหมดในรั้ว (ใหญ่กว่าลานไก่) · `player` = XR Main Camera · `guardPoints` = Empty หน้าประตูรั้ว (0, −13.5) และเชิงบันได
+   - (ถ้ามี) AudioSource + เสียงเห่า 2–3 ไฟล์ใส่ `barkClips`
+5. [ ] NavMesh: หมาต้องเดินอ้อมแปลงผัก กระถาง สุ่มไก่ เสาเรือน (ตั้งเป็น Not Walkable หรือ NavMeshObstacle)
+6. [ ] ทดสอบ: หมาเดินเล่น วิ่งพล่าน ดมพื้น นั่ง นอน ไปเห่าที่ประตู เดินมานั่งหน้าผู้เล่น · ไม่ออกนอกรั้ว · ไม่ไล่ไก่ (ถ้าอยากให้ไล่ไก่ค่อยเพิ่มทีหลัง)
+
 ## 6.1 ต้นมะพร้าว / ต้นกล้วย
 - [ ] ใบใช้ alpha แบบ procedural (ใบย่อยทางมะพร้าว, รอยฉีกใบกล้วย): ต้อง bake เป็น texture ที่มี alpha แล้วใช้ shader แบบ Alpha Clip + เรนเดอร์ 2 ด้าน
 - [ ] สามเหลี่ยม: มะพร้าว 7 ต้น ~12k, กล้วย 14 ต้น (แบบใหม่ใช้ atlas `T_TK_BananaAtlas_BC.png`) ~20k ต้องทำ LOD (ใกล้ ~1.3–2k / กลาง ~400 / ไกล billboard)
@@ -54,6 +70,17 @@
 - [ ] รั้วหน้าขยายไปที่ y = −14 ม. แล้ว (ไม่มีทางเดิน ใช้พื้นดิน) ช่องทางเข้ามีประตูรั้วเตี้ย
 - [ ] พื้นที่แปลงผักจองไว้ที่ `EMPTY_GardenZone` (ลานหน้าบ้านฝั่งขวา ข้างเรือนครัว ประมาณ 9×5.6 ม.) แปลงแบบ**ยกสูง ~70 ซม.** (ผู้ใช้เลือก 30 พ.ย.) ให้ยืนเก็บผักใน VR
 - [ ] (ถ้ามีเวลา) ลมพัดใบไหว: vertex color สำหรับ wind shader
+
+## 6.3 แปลงผัก (ทำใน Blender 8 ธ.ค.) — กลุ่ม `COL_TK_Garden`
+- แปลงไม้ยกสูง 70 ซม. 6 แปลง (3×1 ม.) `SM_TK_Garden_Beds` · ทางเดินกลางกว้าง 1.2 ม. · กระถางดินเผาทรงเตี้ย 38 ซม. + จานรอง `SM_TK_Garden_Pots` (ปรับ 8 ธ.ค.)
+- ต้นผัก (static, ใบไม่ต้องจับ) `SM_TK_Garden_Plants_L1/R1/L2/R2/L3/R3/Pots` + ต้นไม้ `SM_TK_Garden_Tree_Papaya`, `_Mango`
+  - L1 กะเพรา+โหระพา · R1 พริก+มะเขือเทศ · L2 ตะไคร้+ข่า · R2 มะเขือเปราะ+มะเขือพวง · L3 ต้นหอม/ผักชี/ผักชีฝรั่ง/กุยช่าย/สะระแหน่/หอมแดง · R3 ถั่วฝักยาวบนค้างไม้ไผ่ · กระถาง: มะนาว, มะกรูด · มะละกอ (มุมซ้ายหน้า) · มะม่วง (มุมขวาหลัง)
+- ชิ้นที่เด็ดได้ 122 ชิ้น `SM_TK_Pick_*` (ลูกของต้น) custom property `tk_grab=grab`, `tk_kind=ingredient`, `ingredientId` = id เดียวกับ `VeggiePicks.json` + `chili`, `krapow_leaf`
+- ใบ/กิ่ง/เปลือกทั้งหมดใช้วัสดุเดียว `MAT_TK_GardenAtlas` + `Textures/T_TK_GardenAtlas_BC.png` (2048, 16 ช่อง แบบเดียวกับ atlas ต้นกล้วย) · ดินใช้ `T_TK_GardenSoil_BC.png` (ปูซ้ำ, UV ตามพื้นโลก) · ผล/ดอกยังเป็นสีเรียบ (~20 วัสดุ)
+- [ ] ใบไม้ทำหน้าเดียว → `MAT_TK_GardenAtlas` ใน Unity ตั้ง Render Face = Both
+- [ ] ตอนเด็ด: แยกจาก parent → XRGrabInteractable + Rigidbody (ตั้ง isKinematic จนกว่าจะจับ)
+- [ ] ประสิทธิภาพ: แปลงผักรวม ~144k สามเหลี่ยม (static ~120k: มะนาว+มะกรูดในกระถาง 26k, มะม่วง 22k, กะเพรา 12k, พริก 12k) · ทำ LOD/ลดใบก่อนลง Quest
+- [ ] แก้ข้อซ้ำกับฉากเดิม: ของใน `Assets/Gameplay/Art/Models` (M1_Veg_*) เลือกว่าจะใช้ชุดไหน
 
 ## 7. ป้าแสง
 - [ ] วางที่ `EMPTY_AuntSaeng_Spot` (หน้าหอนั่ง หันออกมาหาผู้เล่น)
@@ -244,5 +271,7 @@ Blender ไม่มีฟิสิกส์ติดมา ต้องตั�
 - [ ] หมูสับเพิ่มอีก 1 ถุง (ลาบ + ต้มจืดใช้ร่วมกัน)
 - [ ] (ถ้าต้องการ) หวด + หม้อนึ่งแขวนผนังเป็นของตกแต่ง
 - [ ] (ถ้าต้องการ) ขาตั้งไม้รองตู้เย็น
-- [ ] แปลงผักยกสูง (`EMPTY_GardenZone`) · จุดยืนป้าแสง (`EMPTY_AuntSaeng_Spot`)
+- [x] แปลงผักยกสูง (8 ธ.ค.) กลุ่ม `COL_TK_Garden` — ดูหมวด 6.3
+- [x] หมาไทยหลังอานเฝ้าบ้าน (8 ธ.ค.) ฉาก `DogRig` + `Dog/SK_Dog_ThaiRidgeback.fbx` + `Unity/DogWander.cs` — ดูหมวด "หมาเฝ้าบ้าน"
+- [ ] จุดยืนป้าแสง (`EMPTY_AuntSaeng_Spot`)
 - [ ] ก่อน export: ลบ/ซ่อนของใน `COL_TK_Parked_*` ทั้งหมด · bake วัสดุ procedural (ดูหมวด 2) · เช็กชื่อ `SM_TK_*` ไม่ซ้ำ
