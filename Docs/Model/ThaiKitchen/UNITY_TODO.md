@@ -2,6 +2,17 @@
 
 > เริ่ม 29 พ.ย. 2026 · อัปเดตทุกครั้งที่เพิ่มของที่ต้องตั้งค่าใน Unity
 
+
+## 0. Export เข้า Unity (9 ธ.ค.)
+- ไฟล์ที่ใช้ export: `HouseThai_UnityExport.blend` (สำเนาที่ bake วัสดุแล้ว) · `HouseThai.blend` ยังเป็นต้นฉบับแบบ procedural ไว้แก้ต่อ ถ้าแก้ต้นฉบับแล้วต้อง bake/export ใหม่
+- [x] Bake วัสดุ procedural 22 ชุดเป็นภาพ `Textures/Baked/T_BK_<วัตถุ>_BC/_N.png` (วัสดุใหม่ชื่อ `<เดิม>__<วัตถุ>`) · ใบมะพร้าวมี alpha
+- [x] FBX 5 ไฟล์ที่ `Assets/XR-Web/Art/ThaiHouse/`: `SM_TK_Structure`, `SM_TK_Props` (รวมถ่าน/ไฟเตาอั้งโล่), `SM_TK_Ground`, `SM_TK_Yard` (ไก่ 7 ตัวแบบนิ่ง + สุ่ม ไข่ ประตูรั้ว), `SM_TK_KitchenItems` · texture 102 ไฟล์ใน `ThaiHouse/Textures/`
+- ไม่ได้ export: แปลงผัก `COL_TK_Garden`, ป้าย TrainingLabels, กลุ่ม Parked_*, ไฟ, กล้อง, `INST_TK_Dog`
+- สคริปต์ `Assets/XR-Web/Editor/M5ThaiHouseImport.cs` ตั้งค่า import ให้เอง (normal map, Alpha Clip ใบไม้, lightmap UV ของตัวบ้าน/Props/พื้น)
+- [ ] วาง FBX ทั้ง 5 ลงฉากที่ตำแหน่ง (0,0,0) แล้วเช็กขนาด/ทิศ
+- [ ] ของในครัวรวม ~171k สามเหลี่ยม: เช็ก FPS บน Quest
+- หมายเหตุ: วัตถุ 26 ชิ้นที่ใช้ภาพไม้/ไผ่แต่ไม่มี UV จะเห็นเป็นสีเดียว (เหมือนใน Blender)
+
 ## 1. พัดลมตั้งพื้น (หอนั่ง)
 - [ ] **พัดลมตั้งพื้นในครัว** `SM_TK_KitchenFan_Base/_Head/_Blades` (สำเนาพัดลมหอนั่ง ใช้ mesh เดียวกัน · ชิดผนังด้านซ้ายของครัว ข้างเสา (x 5.42, y −1.2) หันเข้ากลางครัว · เพิ่ม 1 ธ.ค.) → ใช้สคริปต์ส่าย/ใบพัดหมุนชุดเดียวกับข้อด้านล่าง (`tk_oscillate_deg=40`, `tk_spin=1`) · เช็กว่าส่าย ±40° แล้วหัวไม่ชนผนัง/ตู้เย็น
 - [ ] ลำดับชั้น: `SM_TK_Fan_Base` → `SM_TK_Fan_Head` → `SM_TK_Fan_Blades`
