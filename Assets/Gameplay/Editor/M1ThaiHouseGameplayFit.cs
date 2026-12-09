@@ -37,6 +37,7 @@ public static class M1ThaiHouseGameplayFit
         BuildStairsRamp(house, log);
         Physics.SyncTransforms();
         PlaceGardenBasket(Find, house, log);
+        PlacePlayerSpawn(house, log);
 
         EditorSceneManager.MarkSceneDirty(scene);
         Debug.Log("[Fit] " + string.Join(" · ", log));
@@ -204,6 +205,39 @@ public static class M1ThaiHouseGameplayFit
         var box = go.AddComponent<BoxCollider>();
         box.size = new Vector3(width, 0.1f, along.magnitude + 0.25f);   // ซ้อนเข้าชานเล็กน้อย ไม่ให้มีร่อง
         log.Add($"ทางลาดบันได ชัน {Vector3.Angle(along, new Vector3(along.x, 0, along.z)):0}°");
+    }
+
+    // ---------- 5) จุดเกิดผู้เล่น: ลานโล่งหน้าบันได หันหน้าเข้าบ้าน ----------
+    // เดิม XR Origin อยู่ที่บันได/ทางลาดของบ้านใหม่ (ตัวผู้เล่นเกิดซ้อนใน collider → เดินไม่ได้)
+    private static void PlacePlayerSpawn(Transform house, List<string> log)
+    {
+        var origin = Object.FindObjectsByType<Unity.XR.CoreUtils.XROrigin>(FindObjectsInactive.Include, FindObjectsSortMode.None).FirstOrDefault();
+        Transform stairs = house.GetComponentsInChildren<Transform>(true).FirstOrDefault(t => t.name == "SM_TK_Stairs");
+        Transform structure = house.GetComponentsInChildren<Transform>(true).FirstOrDefault(t => t.name == "SM_TK_Structure");
+        if (origin == null || stairs == null || structure == null) { log.Add("ไม่ได้ย้ายจุดเกิด"); return; }
+
+        Bounds sb = Bounds(stairs), hb = Bounds(structure);
+        Vector3 outDir = sb.center - hb.center; outDir.y = 0f;
+        outDir = Mathf.Abs(outDir.x) > Mathf.Abs(outDir.z) ? new Vector3(Mathf.Sign(outDir.x), 0, 0) : new Vector3(0, 0, Mathf.Sign(outDir.z));
+        float half = Vector3.Dot(sb.extents, new Vector3(Mathf.Abs(outDir.x), 0, Mathf.Abs(outDir.z)));
+        Vector3 c = new Vector3(sb.center.x, 0f, sb.center.z);
+
+        Physics.SyncTransforms();
+        Vector3 spot = c + outDir * (half + 2.5f);
+        for (int i = 0; i < 12; i++)
+        {
+            Vector3 p = c + outDir * (half + 2.5f + i * 0.5f);
+            p.y = FloorAt(p, house, 1.0f) ?? 0f;
+            // ตัวผู้เล่นสูง ~1.7 ม. รัศมี 0.3 ม. ต้องไม่ชนอะไร (ไม่นับ trigger และตัวผู้เล่นเอง)
+            bool blocked = Physics.OverlapCapsule(p + Vector3.up * 0.35f, p + Vector3.up * 1.6f, 0.3f, ~0, QueryTriggerInteraction.Ignore)
+                                  .Any(col => !col.transform.IsChildOf(origin.transform));
+            spot = p;
+            if (!blocked) break;
+        }
+
+        Undo.RecordObject(origin.transform, "Fit Gameplay");
+        origin.transform.SetPositionAndRotation(spot, Quaternion.LookRotation(-outDir, Vector3.up));
+        log.Add($"จุดเกิดผู้เล่นย้ายมาลานหน้าบันได ({spot.x:0.0}, {spot.y:0.00}, {spot.z:0.0})");
     }
 
     // ---------- 4) ตะกร้าเก็บผัก ตีนบันได ----------
