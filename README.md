@@ -9,7 +9,7 @@
 ## เริ่มต้น
 
 1. เปิดโฟลเดอร์โปรเจกต์ด้วย Unity Hub (Editor 6000.5.9f1)
-2. ฉากหลัก: `Assets/Scenes/MainVR.unity` · ฉากทดลองระบบ: `Assets/Scenes/GameplayTest_M1.unity`
+2. ฉากหลัก: `Assets/Scenes/GameplayTest_M1.unity` · ฉากดูโมเดลบ้าน: `Assets/Scenes/ThaiHouse_Test.unity`
 3. กด Play แล้วใช้ XR Interaction Simulator ควบคุมด้วยคีย์บอร์ดและเมาส์
 4. ลงแว่นจริงดูที่ [`Docs/Planning/VR/QUEST_3_SETUP.md`](Docs/Planning/VR/QUEST_3_SETUP.md)
 
