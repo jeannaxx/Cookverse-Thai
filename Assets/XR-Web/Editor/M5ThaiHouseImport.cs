@@ -4,7 +4,8 @@ using UnityEngine;
 // ตั้งค่าการ import ให้โมเดลบ้านไทยที่ export จาก HouseThai_UnityExport.blend
 // (โฟลเดอร์ Assets/XR-Web/Art/ThaiHouse) โดยอัตโนมัติ
 // - FBX: ไม่เอากล้อง/ไฟ, สร้าง Lightmap UV ให้ของที่ไม่ขยับ (ตัวบ้าน, Props, พื้น), แปลงวัสดุจาก Blender เป็น URP Lit
-// - Texture ที่ลงท้าย _N = Normal map
+// - Texture ที่ลงท้าย _N หรือมี _nor_gl (PolyHaven) = Normal map
+// - สีวัสดุจริงมาจาก M5ThaiHouseMaterials.cs (อ่าน ThaiHouse_Materials.json)
 // - ใบไม้ที่มีพื้นโปร่ง (ใบมะพร้าว, atlas ใบกล้วย): เปิด Alpha Clip + เรนเดอร์ 2 ด้าน
 // ถ้า import ไปแล้วก่อนมีสคริปต์นี้: คลิกขวาโฟลเดอร์ ThaiHouse > Reimport
 public class M5ThaiHouseImport : AssetPostprocessor
@@ -26,10 +27,15 @@ public class M5ThaiHouseImport : AssetPostprocessor
         mi.materialLocation = ModelImporterMaterialLocation.InPrefab;
         mi.materialSearch = ModelImporterMaterialSearch.RecursiveUp;
         mi.importTangents = ModelImporterTangents.CalculateMikk;
+        // FBX จาก Blender export โดยไม่ bake แกน (bake ใน Blender ทำให้ลูกของวัตถุที่หมุนอยู่ เช่น ชั้นประตูตู้เย็น หลุดตำแหน่ง)
+        // ให้ Unity แปลงแกนเองแทน วัตถุจะได้ rotation สะอาด
+        mi.bakeAxisConversion = true;
 
         string file = System.IO.Path.GetFileNameWithoutExtension(assetPath);
         bool isStatic = file == "SM_TK_Structure" || file == "SM_TK_Props" || file == "SM_TK_Ground";
         mi.generateSecondaryUV = isStatic;
+        // พื้นกับตัวบ้านต้องมี Collider ไม่งั้นผู้เล่นตกทะลุพื้น
+        mi.addCollider = file == "SM_TK_Ground" || file == "SM_TK_Structure";
 
         // ไก่ในลานเป็น skinned mesh: rig แบบ Generic ไม่ต้องมีคลิป (ไก่ที่เดินได้ใช้ FBX แยกใน Chicken/)
         if (file == "SM_TK_Yard")
@@ -49,7 +55,7 @@ public class M5ThaiHouseImport : AssetPostprocessor
         if (!InRoot(assetPath)) return;
         var ti = (TextureImporter)assetImporter;
         string name = System.IO.Path.GetFileNameWithoutExtension(assetPath);
-        if (name.EndsWith("_N"))
+        if (name.EndsWith("_N") || name.Contains("_nor_gl"))
         {
             ti.textureType = TextureImporterType.NormalMap;
         }

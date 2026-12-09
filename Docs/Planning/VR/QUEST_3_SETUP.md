@@ -24,7 +24,7 @@ Unity 6000.5.9f1, OpenXR 1.17.1, Unity OpenXR Meta 2.5.1 และ XR Interactio
 2. File → Build Profiles → Meta Quest (ถ้าไม่มีให้ใช้ Android) → Switch Platform
 3. ตั้ง Scene List ให้ Scene ที่จะทดสอบเป็นลำดับแรก
    - รอบทดสอบระบบ Gameplay (เช่น 26 ต.ค.): `Assets/Scenes/GameplayTest_M1.unity`
-   - รอบเดโมฉากหลัก: `Assets/Scenes/MainVR.unity`
+   - รอบเดโมฉากหลัก: `Assets/Scenes/GameplayTest_M1.unity`
    - ปิด `SampleScene` และ `BasicScene`
 4. Project Settings → XR Plug-in Management → Android: เปิด OpenXR และ Initialize XR on Startup แล้วแก้ Error ใน Project Validation
 5. Player Settings: ตรวจว่าเป็น IL2CPP และ ARM64 อย่าเปลี่ยนเวอร์ชันแพ็กเกจหรือ SDK แบบสุ่ม

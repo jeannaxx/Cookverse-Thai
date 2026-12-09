@@ -1,0 +1,3031 @@
+{
+ "materials": [
+  {
+   "name": "MAT_CK_Beak",
+   "baseColor": [
+    0.550000011920929,
+    0.41999998688697815,
+    0.18000000715255737,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_CK_Comb",
+   "baseColor": [
+    0.550000011920929,
+    0.029999999329447746,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_CK_Eye",
+   "baseColor": [
+    0.019999999552965164,
+    0.009999999776482582,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.8
+  },
+  {
+   "name": "MAT_CK_HenFeather",
+   "baseColor": [
+    0.20000000298023224,
+    0.10000000149011612,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2
+  },
+  {
+   "name": "MAT_CK_LegYellow",
+   "baseColor": [
+    0.6000000238418579,
+    0.44999998807907104,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.45
+  },
+  {
+   "name": "MAT_CK_NeckHackle",
+   "baseColor": [
+    0.3499999940395355,
+    0.15000000596046448,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_CK_RoosterFeather",
+   "baseColor": [
+    0.20000000298023224,
+    0.03999999910593033,
+    0.012000000104308128,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_CK_TailDark",
+   "baseColor": [
+    0.00800000037997961,
+    0.019999999552965164,
+    0.012000000104308128,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_Pilot_CarbonSteel__Wok",
+   "baseMap": "T_BK_Wok_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_Pilot_HandleWood",
+   "baseMap": "kitchen_wood_Diffuse_1k",
+   "baseColor": [
+    0.550000011920929,
+    0.36000001430511475,
+    0.2199999988079071,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "kitchen_wood_nor_gl_1k"
+  },
+  {
+   "name": "MAT_Pilot_Stainless__Ladle",
+   "baseMap": "T_BK_Ladle_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_Pilot_Stainless__Utensil_Cleaver",
+   "baseMap": "T_BK_Utensil_Cleaver_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_Pilot_Stainless__Utensil_ParingKnife",
+   "baseMap": "T_BK_Utensil_ParingKnife_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_Pilot_Stainless__WashTrough_Plug",
+   "baseMap": "T_BK_WashTrough_Plug_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Aluminium",
+   "baseColor": [
+    0.6000000238418579,
+    0.6000000238418579,
+    0.6200000047683716,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_Bamboo",
+   "baseMap": "bamboo_wall_Diffuse_1k",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "bamboo_wall_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_BambooNode__StoveUtensilHolder",
+   "baseMap": "T_BK_StoveUtensilHolder_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_BambooTube__StoveUtensilHolder",
+   "baseMap": "T_BK_StoveUtensilHolder_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.45
+  },
+  {
+   "name": "MAT_TK_BambooWeave__Kratip",
+   "baseMap": "T_BK_Kratip_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_BambooWeave__Kratip_Lid",
+   "baseMap": "T_BK_Kratip_Lid_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Banana",
+   "baseColor": [
+    0.75,
+    0.6200000047683716,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_BananaAtlas",
+   "baseMap": "T_TK_BananaAtlas_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "alphaClip": true
+  },
+  {
+   "name": "MAT_TK_BananaFlower",
+   "baseColor": [
+    0.25,
+    0.029999999329447746,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_BananaLeaf",
+   "baseColor": [
+    0.11999999731779099,
+    0.3199999928474426,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_BananaStem2__Bananas",
+   "baseMap": "T_BK_Bananas_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "normalMap": "T_BK_Bananas_N"
+  },
+  {
+   "name": "MAT_TK_BlanketRed",
+   "baseColor": [
+    0.17000000178813934,
+    0.012000000104308128,
+    0.009999999776482582,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_Bone",
+   "baseColor": [
+    0.8999999761581421,
+    0.8600000143051147,
+    0.7799999713897705,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Brass",
+   "baseColor": [
+    0.550000011920929,
+    0.3799999952316284,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_CarpetFloral",
+   "baseMap": "T_TK_CarpetFloral_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.05
+  },
+  {
+   "name": "MAT_TK_Carpet__Hall_Furniture",
+   "baseMap": "T_BK_Hall_Furniture_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_Charcoal",
+   "baseColor": [
+    0.029999999329447746,
+    0.029999999329447746,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2
+  },
+  {
+   "name": "MAT_TK_ChickenSkin",
+   "baseColor": [
+    0.8600000143051147,
+    0.6800000071525574,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Chrome",
+   "baseColor": [
+    0.8500000238418579,
+    0.8500000238418579,
+    0.8700000047683716,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_ClaySooty__AngLoStove_01",
+   "baseMap": "T_BK_AngLoStove_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_ClaySooty__ClayPot",
+   "baseMap": "T_BK_ClayPot_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_CoalGlow",
+   "baseColor": [
+    0.8999999761581421,
+    0.25,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": [
+    1.2000000476837158,
+    0.4200000095367429,
+    0.0600000032782555
+   ]
+  },
+  {
+   "name": "MAT_TK_Coconut",
+   "baseColor": [
+    0.1599999964237213,
+    0.30000001192092896,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_CoconutOld",
+   "baseColor": [
+    0.2199999988079071,
+    0.11999999731779099,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Black",
+   "baseColor": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Blue",
+   "baseColor": [
+    0.10000000149011612,
+    0.30000001192092896,
+    0.75,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Brown",
+   "baseColor": [
+    0.20000000298023224,
+    0.07999999821186066,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Brown2",
+   "baseColor": [
+    0.3499999940395355,
+    0.15000000596046448,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_DarkGreen",
+   "baseColor": [
+    0.05999999865889549,
+    0.30000001192092896,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Gold",
+   "baseColor": [
+    0.8500000238418579,
+    0.6499999761581421,
+    0.20000000298023224,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Green",
+   "baseColor": [
+    0.05000000074505806,
+    0.44999998807907104,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Navy",
+   "baseColor": [
+    0.05000000074505806,
+    0.10000000149011612,
+    0.3499999940395355,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Orange",
+   "baseColor": [
+    0.949999988079071,
+    0.5,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Red",
+   "baseColor": [
+    0.7200000286102295,
+    0.05999999865889549,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Wood",
+   "baseColor": [
+    0.44999998807907104,
+    0.2800000011920929,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_Cond_Cap_Yellow",
+   "baseColor": [
+    0.949999988079071,
+    0.75,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_ChiliFlakes",
+   "baseColor": [
+    0.6000000238418579,
+    0.07999999821186066,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.15
+  },
+  {
+   "name": "MAT_TK_Cond_ChiliPaste",
+   "baseColor": [
+    0.3499999940395355,
+    0.05999999865889549,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Cond_CurryGreen",
+   "baseColor": [
+    0.18000000715255737,
+    0.3199999928474426,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Cond_CurryKhaoSoi",
+   "baseColor": [
+    0.6499999761581421,
+    0.2199999988079071,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Cond_CurryMassaman",
+   "baseColor": [
+    0.44999998807907104,
+    0.15000000596046448,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Cond_FriedGarlic",
+   "baseColor": [
+    0.800000011920929,
+    0.550000011920929,
+    0.20000000298023224,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.15
+  },
+  {
+   "name": "MAT_TK_Cond_GlassAmber",
+   "baseColor": [
+    0.75,
+    0.41999998688697815,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.97
+  },
+  {
+   "name": "MAT_TK_Cond_GlassClear",
+   "baseColor": [
+    0.949999988079071,
+    0.9700000286102295,
+    0.9599999785423279,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.98
+  },
+  {
+   "name": "MAT_TK_Cond_GlassDark",
+   "baseColor": [
+    0.07999999821186066,
+    0.029999999329447746,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95
+  },
+  {
+   "name": "MAT_TK_Cond_GlassSoyLight",
+   "baseColor": [
+    0.550000011920929,
+    0.25,
+    0.07000000029802322,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.97
+  },
+  {
+   "name": "MAT_TK_Cond_GlassTamarind",
+   "baseColor": [
+    0.3499999940395355,
+    0.15000000596046448,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95
+  },
+  {
+   "name": "MAT_TK_Cond_MSG",
+   "baseColor": [
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9800000190734863,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Cond_PalmSugar",
+   "baseColor": [
+    0.550000011920929,
+    0.33000001311302185,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_Cond_Pepper",
+   "baseColor": [
+    0.25,
+    0.2199999988079071,
+    0.20000000298023224,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_Cond_PlasticClear",
+   "baseColor": [
+    0.949999988079071,
+    0.949999988079071,
+    0.949999988079071,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.88
+  },
+  {
+   "name": "MAT_TK_Cond_PlasticOil",
+   "baseColor": [
+    0.9800000190734863,
+    0.800000011920929,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.92
+  },
+  {
+   "name": "MAT_TK_Cond_PlasticWhite",
+   "baseColor": [
+    0.9200000166893005,
+    0.9200000166893005,
+    0.8999999761581421,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Cond_RoastedRice",
+   "baseColor": [
+    0.7200000286102295,
+    0.550000011920929,
+    0.3199999928474426,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_Cond_Salt",
+   "baseColor": [
+    0.949999988079071,
+    0.949999988079071,
+    0.9700000286102295,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Cond_Sugar",
+   "baseColor": [
+    0.949999988079071,
+    0.9300000071525574,
+    0.8799999952316284,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2
+  },
+  {
+   "name": "MAT_TK_CondimentLabels",
+   "baseMap": "T_TK_CondimentLabels_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_CondimentLabels2",
+   "baseMap": "T_TK_CondimentLabels2_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_CondimentLabels3",
+   "baseMap": "T_TK_CondimentLabels3_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_CookedRice",
+   "baseColor": [
+    0.9200000166893005,
+    0.8999999761581421,
+    0.8399999737739563,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_Cord",
+   "baseColor": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_CrisperPlastic",
+   "baseColor": [
+    0.75,
+    0.8500000238418579,
+    0.800000011920929,
+    0.3499999940395355
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Curtain",
+   "baseColor": [
+    0.9200000166893005,
+    0.8999999761581421,
+    0.8500000238418579,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_CushionStripe__Bed_Chairs",
+   "baseMap": "T_BK_Bed_Chairs_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_CushionStripe__Hall_Cushions",
+   "baseMap": "T_BK_Hall_Cushions_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_CushionStripe__Hall_Furniture",
+   "baseMap": "T_BK_Hall_Furniture_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_Dec_BananaLeaf",
+   "baseColor": [
+    0.18000000715255737,
+    0.41999998688697815,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Dec_Cabbage",
+   "baseColor": [
+    0.6200000047683716,
+    0.800000011920929,
+    0.44999998807907104,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_Dec_CapGreen",
+   "baseColor": [
+    0.10000000149011612,
+    0.44999998807907104,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Dec_Carrot",
+   "baseColor": [
+    0.949999988079071,
+    0.44999998807907104,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Dec_ChiliSauce",
+   "baseColor": [
+    0.699999988079071,
+    0.07999999821186066,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.8
+  },
+  {
+   "name": "MAT_TK_Dec_Cucumber",
+   "baseColor": [
+    0.11999999731779099,
+    0.3799999952316284,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Dec_Curry",
+   "baseColor": [
+    0.75,
+    0.4000000059604645,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Dec_Eggplant",
+   "baseColor": [
+    0.30000001192092896,
+    0.11999999731779099,
+    0.4000000059604645,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_Dec_Glass",
+   "baseColor": [
+    0.9200000166893005,
+    0.949999988079071,
+    0.949999988079071,
+    0.30000001192092896
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Dec_Grape",
+   "baseColor": [
+    0.3499999940395355,
+    0.11999999731779099,
+    0.3499999940395355,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_Dec_Green",
+   "baseColor": [
+    0.20000000298023224,
+    0.5,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Dec_Ice",
+   "baseColor": [
+    0.800000011920929,
+    0.9200000166893005,
+    1.0,
+    0.44999998807907104
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Dec_IceBag",
+   "baseColor": [
+    0.949999988079071,
+    0.9700000286102295,
+    1.0,
+    0.30000001192092896
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Dec_IceTray",
+   "baseColor": [
+    0.550000011920929,
+    0.7799999713897705,
+    0.949999988079071,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Dec_Kapi",
+   "baseColor": [
+    0.2800000011920929,
+    0.11999999731779099,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_Dec_Mango",
+   "baseColor": [
+    0.9800000190734863,
+    0.699999988079071,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Dec_Red",
+   "baseColor": [
+    0.75,
+    0.07999999821186066,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Dec_RoseApple",
+   "baseColor": [
+    0.8799999952316284,
+    0.30000001192092896,
+    0.3499999940395355,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_Dec_SweetChili",
+   "baseColor": [
+    0.8500000238418579,
+    0.3499999940395355,
+    0.10000000149011612,
+    0.8500000238418579
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.9,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Dec_Tomato",
+   "baseColor": [
+    0.800000011920929,
+    0.10000000149011612,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_Dec_Watermelon",
+   "baseColor": [
+    0.8500000238418579,
+    0.15000000596046448,
+    0.18000000715255737,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Dec_WhiteCeramic",
+   "baseColor": [
+    0.9300000071525574,
+    0.9200000166893005,
+    0.8799999952316284,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_Dec_Yogurt",
+   "baseColor": [
+    0.949999988079071,
+    0.9300000071525574,
+    0.8999999761581421,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_DrainTray",
+   "baseColor": [
+    0.9300000071525574,
+    0.9300000071525574,
+    0.9100000262260437,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_DrinkLabels",
+   "baseMap": "T_TK_DrinkLabels_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_Drink_CapBlue",
+   "baseColor": [
+    0.10000000149011612,
+    0.3499999940395355,
+    0.800000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Drink_CapGold",
+   "baseColor": [
+    0.8500000238418579,
+    0.6499999761581421,
+    0.20000000298023224,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_Drink_CapRed",
+   "baseColor": [
+    0.75,
+    0.07999999821186066,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Drink_ColaGlass",
+   "baseColor": [
+    0.11999999731779099,
+    0.03999999910593033,
+    0.019999999552965164,
+    0.9200000166893005
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Drink_GreenGlass",
+   "baseColor": [
+    0.10000000149011612,
+    0.550000011920929,
+    0.20000000298023224,
+    0.800000011920929
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_Drink_WaterPET",
+   "baseColor": [
+    0.8500000238418579,
+    0.9300000071525574,
+    0.9800000190734863,
+    0.3499999940395355
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_EggBoxClear",
+   "baseColor": [
+    0.25,
+    0.5,
+    0.6800000071525574,
+    0.6000000238418579
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_EggShell",
+   "baseColor": [
+    0.44999998807907104,
+    0.27000001072883606,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.45
+  },
+  {
+   "name": "MAT_TK_EggTofu",
+   "baseColor": [
+    0.9300000071525574,
+    0.800000011920929,
+    0.41999998688697815,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_EnamelWhite",
+   "baseColor": [
+    0.800000011920929,
+    0.800000011920929,
+    0.7599999904632568,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.8
+  },
+  {
+   "name": "MAT_TK_FanBlade",
+   "baseColor": [
+    0.2199999988079071,
+    0.44999998807907104,
+    0.7200000286102295,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.8
+  },
+  {
+   "name": "MAT_TK_FanBody",
+   "baseColor": [
+    0.7799999713897705,
+    0.7200000286102295,
+    0.5799999833106995,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_FanChrome",
+   "baseColor": [
+    0.800000011920929,
+    0.800000011920929,
+    0.8199999928474426,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.8
+  },
+  {
+   "name": "MAT_TK_FanDark",
+   "baseColor": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Firewood",
+   "baseColor": [
+    0.10000000149011612,
+    0.06499999761581421,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.08
+  },
+  {
+   "name": "MAT_TK_FirewoodEnd",
+   "baseColor": [
+    0.36000001430511475,
+    0.25999999046325684,
+    0.1599999964237213,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.15
+  },
+  {
+   "name": "MAT_TK_FishBall",
+   "baseColor": [
+    0.8600000143051147,
+    0.8399999737739563,
+    0.7799999713897705,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.45
+  },
+  {
+   "name": "MAT_TK_FishEye",
+   "baseColor": [
+    0.009999999776482582,
+    0.009999999776482582,
+    0.009999999776482582,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95
+  },
+  {
+   "name": "MAT_TK_FishFin",
+   "baseMap": "T_TK_FishFin_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FishIris",
+   "baseColor": [
+    0.7200000286102295,
+    0.6600000262260437,
+    0.47999998927116394,
+    1.0
+   ],
+   "metallic": 0.6000000238418579,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_Flame",
+   "baseColor": [
+    1.0,
+    0.5,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "emission": [
+    12.0,
+    6.6000001430511475,
+    1.4399999678134918
+   ]
+  },
+  {
+   "name": "MAT_TK_FloorPlank",
+   "baseMap": "dark_wooden_planks_Diffuse_1k",
+   "baseColor": [
+    0.36000001430511475,
+    0.23000000417232513,
+    0.15000000596046448,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "dark_wooden_planks_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_FoodBoxClear",
+   "baseColor": [
+    0.949999988079071,
+    0.9700000286102295,
+    0.9900000095367432,
+    0.1599999964237213
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_FoodBoxLid_Blue",
+   "baseColor": [
+    0.10000000149011612,
+    0.30000001192092896,
+    0.6499999761581421,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_FoodBoxLid_Green",
+   "baseColor": [
+    0.15000000596046448,
+    0.47999998927116394,
+    0.20000000298023224,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_FoodBoxLid_Red",
+   "baseColor": [
+    0.6200000047683716,
+    0.05000000074505806,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_FoodFish",
+   "baseMap": "T_TK_FoodAtlas_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FoodSkin",
+   "baseMap": "T_TK_FoodAtlas_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_FoodWet",
+   "baseMap": "T_TK_FoodAtlas_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_FridgeEnamel__Fridge_Body",
+   "baseMap": "T_BK_Fridge_Body_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FridgeEnamel__Fridge_Door",
+   "baseMap": "T_BK_Fridge_Door_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FridgeEnamel__Fridge_DoorShelf_01",
+   "baseMap": "T_BK_Fridge_DoorShelf_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FridgeEnamel__Fridge_DoorShelf_02",
+   "baseMap": "T_BK_Fridge_DoorShelf_02_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FridgeEnamel__Fridge_DoorShelf_03",
+   "baseMap": "T_BK_Fridge_DoorShelf_03_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_Body",
+   "baseMap": "T_BK_Fridge_Body_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_Door",
+   "baseMap": "T_BK_Fridge_Door_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_DoorShelf_01",
+   "baseMap": "T_BK_Fridge_DoorShelf_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_DoorShelf_02",
+   "baseMap": "T_BK_Fridge_DoorShelf_02_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_DoorShelf_03",
+   "baseMap": "T_BK_Fridge_DoorShelf_03_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeInner__Fridge_Freezer",
+   "baseMap": "T_BK_Fridge_Freezer_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_FridgeMagnets",
+   "baseMap": "T_TK_FridgeMagnets_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_FridgeSauceLabels",
+   "baseMap": "T_TK_FridgeSauceLabels_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_FridgeSticker",
+   "baseMap": "T_TK_FridgeSticker_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_FridgeTopCap__Fridge_TopCap",
+   "baseMap": "T_BK_Fridge_TopCap_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_GarlandFlower",
+   "baseColor": [
+    0.6000000238418579,
+    0.05000000074505806,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_GarlandString",
+   "baseColor": [
+    0.8199999928474426,
+    0.800000011920929,
+    0.7400000095367432,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2
+  },
+  {
+   "name": "MAT_TK_Gasket",
+   "baseColor": [
+    0.11999999731779099,
+    0.11999999731779099,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_GlassNoodle",
+   "baseColor": [
+    0.8999999761581421,
+    0.8999999761581421,
+    0.8600000143051147,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_Gold",
+   "baseColor": [
+    0.800000011920929,
+    0.550000011920929,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_GreenBanana",
+   "baseColor": [
+    0.11999999731779099,
+    0.30000001192092896,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_GrillIron",
+   "baseColor": [
+    0.07999999821186066,
+    0.07999999821186066,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.800000011920929,
+   "smoothness": 0.45
+  },
+  {
+   "name": "MAT_TK_Ground",
+   "baseMap": "brown_mud_leaves_01_Diffuse_1k",
+   "baseColor": [
+    0.6200000047683716,
+    0.6600000262260437,
+    0.44999998807907104,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "brown_mud_leaves_01_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_HearthAsh",
+   "baseColor": [
+    0.02500000037252903,
+    0.02199999988079071,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.02
+  },
+  {
+   "name": "MAT_TK_JarGlaze__Bed_LampVase",
+   "baseMap": "T_BK_Bed_LampVase_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_JarGlaze__ClayJars",
+   "baseMap": "T_BK_ClayJars_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_JarGlaze__Hall_Decor",
+   "baseMap": "T_BK_Hall_Decor_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "normalMap": "T_BK_Hall_Decor_N"
+  },
+  {
+   "name": "MAT_TK_JarGlaze__PlaraJar",
+   "baseMap": "T_BK_PlaraJar_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "normalMap": "T_BK_PlaraJar_N"
+  },
+  {
+   "name": "MAT_TK_JarGlaze__PlaraJar_Lid",
+   "baseMap": "T_BK_PlaraJar_Lid_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "normalMap": "T_BK_PlaraJar_Lid_N"
+  },
+  {
+   "name": "MAT_TK_JarGlaze__WaterJar",
+   "baseMap": "T_BK_WaterJar_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Jasmine",
+   "baseColor": [
+    0.8500000238418579,
+    0.8299999833106995,
+    0.75,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_LacquerRed",
+   "baseColor": [
+    0.3799999952316284,
+    0.03999999910593033,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_LanternGlass",
+   "baseColor": [
+    1.0,
+    0.8500000238418579,
+    0.550000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.9,
+   "emission": [
+    8.0,
+    5.599999904632568,
+    2.799999952316284
+   ]
+  },
+  {
+   "name": "MAT_TK_Loofah",
+   "baseColor": [
+    0.41999998688697815,
+    0.33000001311302185,
+    0.1599999964237213,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.05
+  },
+  {
+   "name": "MAT_TK_MagnetRed",
+   "baseColor": [
+    0.800000011920929,
+    0.07999999821186066,
+    0.05999999865889549,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Mango",
+   "baseColor": [
+    0.6499999761581421,
+    0.5,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Marigold__Hall_Decor",
+   "baseMap": "T_BK_Hall_Decor_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "normalMap": "T_BK_Hall_Decor_N"
+  },
+  {
+   "name": "MAT_TK_MilkLabels",
+   "baseMap": "T_TK_MilkLabels_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_MinceFat",
+   "baseColor": [
+    0.8600000143051147,
+    0.7200000286102295,
+    0.6800000071525574,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_MincedPork",
+   "baseColor": [
+    0.41999998688697815,
+    0.09000000357627869,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_MortarWood",
+   "baseMap": "brown_planks_05_Diffuse_1k",
+   "baseColor": [
+    0.28160000267028806,
+    0.15200000035762784,
+    0.07920000075101852,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "brown_planks_05_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_OldWoodDark",
+   "baseMap": "brown_planks_05_Diffuse_1k",
+   "baseColor": [
+    0.08799999952316284,
+    0.04749999940395355,
+    0.02474999986588955,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "brown_planks_05_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_Orange",
+   "baseColor": [
+    0.699999988079071,
+    0.25,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_OutletHole",
+   "baseColor": [
+    0.019999999552965164,
+    0.019999999552965164,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2
+  },
+  {
+   "name": "MAT_TK_OutletPlastic",
+   "baseColor": [
+    0.8600000143051147,
+    0.8399999737739563,
+    0.7799999713897705,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Pack_EggNoodle",
+   "baseColor": [
+    0.949999988079071,
+    0.7799999713897705,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Pack_Mushroom",
+   "baseColor": [
+    0.800000011920929,
+    0.7799999713897705,
+    0.7200000286102295,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Pack_Noodle",
+   "baseColor": [
+    0.9200000166893005,
+    0.8799999952316284,
+    0.75,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Pack_Peanut",
+   "baseColor": [
+    0.75,
+    0.550000011920929,
+    0.30000001192092896,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Pack_Shrimp",
+   "baseColor": [
+    0.9200000166893005,
+    0.5,
+    0.3199999928474426,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Pack_Sprout",
+   "baseColor": [
+    0.9300000071525574,
+    0.949999988079071,
+    0.8500000238418579,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_Pack_Tofu",
+   "baseColor": [
+    0.9700000286102295,
+    0.9399999976158142,
+    0.800000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_Pack_White",
+   "baseColor": [
+    0.949999988079071,
+    0.949999988079071,
+    0.9300000071525574,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_PalmFrondDry__Palms",
+   "baseMap": "T_BK_Palms_PalmFrondDry_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "alphaClip": true
+  },
+  {
+   "name": "MAT_TK_PalmFrond__Palms",
+   "baseMap": "T_BK_Palms_PalmFrond_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "alphaClip": true
+  },
+  {
+   "name": "MAT_TK_PalmTrunk2__Palms",
+   "baseMap": "T_BK_Palms_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "normalMap": "T_BK_Palms_N"
+  },
+  {
+   "name": "MAT_TK_PantryLabels",
+   "baseMap": "T_TK_PantryLabels_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_PhaKhaoMa",
+   "baseMap": "T_TK_PhaKhaoMa_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_PickledCrab",
+   "baseColor": [
+    0.2199999988079071,
+    0.18000000715255737,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_PillowWhite",
+   "baseColor": [
+    0.800000011920929,
+    0.7799999713897705,
+    0.7400000095367432,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.15
+  },
+  {
+   "name": "MAT_TK_PlantLeaf",
+   "baseColor": [
+    0.05000000074505806,
+    0.17000000178813934,
+    0.029999999329447746,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_Plara",
+   "baseColor": [
+    0.30000001192092896,
+    0.2199999988079071,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_PlasticBag",
+   "baseColor": [
+    0.8999999761581421,
+    0.9300000071525574,
+    0.949999988079071,
+    0.11999999731779099
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.9,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_PlateBlueRim",
+   "baseColor": [
+    0.10000000149011612,
+    0.20000000298023224,
+    0.5,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_PlateWhite",
+   "baseColor": [
+    0.8600000143051147,
+    0.8500000238418579,
+    0.800000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_PlugBlack",
+   "baseColor": [
+    0.03999999910593033,
+    0.03999999910593033,
+    0.04500000178813934,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_RCBody",
+   "baseMap": "T_TK_RiceCooker_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_RCGray",
+   "baseColor": [
+    0.550000011920929,
+    0.5600000023841858,
+    0.5799999833106995,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_RCPanel",
+   "baseMap": "T_TK_RiceCookerPanel_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65
+  },
+  {
+   "name": "MAT_TK_RCWhite",
+   "baseColor": [
+    0.9300000071525574,
+    0.9300000071525574,
+    0.9200000166893005,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_RackSteel",
+   "baseColor": [
+    0.75,
+    0.7599999904632568,
+    0.7799999713897705,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_Rattan",
+   "baseColor": [
+    0.11999999731779099,
+    0.05999999865889549,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_RawSquid",
+   "baseColor": [
+    0.8199999928474426,
+    0.7400000095367432,
+    0.7200000286102295,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.75
+  },
+  {
+   "name": "MAT_TK_RiceBags",
+   "baseMap": "T_TK_RiceBags_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25
+  },
+  {
+   "name": "MAT_TK_RoofTile",
+   "baseMap": "clay_roof_tiles_02_Diffuse_1k",
+   "baseColor": [
+    0.30000001192092896,
+    0.15000000596046448,
+    0.10000000149011612,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "clay_roof_tiles_02_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_RoosterBowl",
+   "baseMap": "T_TK_RoosterBowl_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_RoosterPlate",
+   "baseMap": "T_TK_RoosterPlate_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.85
+  },
+  {
+   "name": "MAT_TK_RubberBand",
+   "baseColor": [
+    0.6000000238418579,
+    0.05000000074505806,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_ScreenMesh",
+   "baseMap": "T_TK_ScreenMesh_BCA",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "alphaClip": true
+  },
+  {
+   "name": "MAT_TK_SheetWhite",
+   "baseColor": [
+    0.7200000286102295,
+    0.699999988079071,
+    0.6600000262260437,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.1
+  },
+  {
+   "name": "MAT_TK_ShelfGlass",
+   "baseColor": [
+    0.8500000238418579,
+    0.9200000166893005,
+    0.8999999761581421,
+    0.2199999988079071
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "transparent": true
+  },
+  {
+   "name": "MAT_TK_ShrimpTail",
+   "baseColor": [
+    0.6200000047683716,
+    0.5,
+    0.47999998927116394,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_SlotDark",
+   "baseColor": [
+    0.019999999552965164,
+    0.014999999664723873,
+    0.009999999776482582,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_StickyRice",
+   "baseColor": [
+    0.949999988079071,
+    0.9300000071525574,
+    0.8600000143051147,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_StrawWeave__PB_LidBox",
+   "baseMap": "T_BK_PB_LidBox_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "normalMap": "T_BK_PB_LidBox_N"
+  },
+  {
+   "name": "MAT_TK_StrawWeave__PB_LidBox_Lid",
+   "baseMap": "T_BK_PB_LidBox_Lid_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "normalMap": "T_BK_PB_LidBox_Lid_N"
+  },
+  {
+   "name": "MAT_TK_StrawWeave__PB_LowBasket",
+   "baseMap": "T_BK_PB_LowBasket_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "normalMap": "T_BK_PB_LowBasket_N"
+  },
+  {
+   "name": "MAT_TK_StrawWeave__PB_TallBasket",
+   "baseMap": "T_BK_PB_TallBasket_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "normalMap": "T_BK_PB_TallBasket_N"
+  },
+  {
+   "name": "MAT_TK_Terracotta__AngLoStove_01",
+   "baseMap": "T_BK_AngLoStove_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Terracotta__ChickenFeeder",
+   "baseMap": "T_BK_ChickenFeeder_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Terracotta__ClayJars",
+   "baseMap": "T_BK_ClayJars_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Terracotta__Hall_Plants",
+   "baseMap": "T_BK_Hall_Plants_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_Timber",
+   "baseMap": "brown_planks_05_Diffuse_1k",
+   "baseColor": [
+    0.1599999964237213,
+    0.0949999988079071,
+    0.054999999701976776,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "brown_planks_05_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_TinBand__AngLoStove_01",
+   "baseMap": "T_BK_AngLoStove_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_TinBand__Bed_LampVase",
+   "baseMap": "T_BK_Bed_LampVase_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_TinBand__Dipper",
+   "baseMap": "T_BK_Dipper_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_TinBand__Hall_Lanterns",
+   "baseMap": "T_BK_Hall_Lanterns_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_TinBand__Lantern",
+   "baseMap": "T_BK_Lantern_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_TinCan",
+   "baseColor": [
+    0.75,
+    0.75,
+    0.75,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_TroughWater",
+   "baseColor": [
+    0.09000000357627869,
+    0.15000000596046448,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.96
+  },
+  {
+   "name": "MAT_TK_V_Banana",
+   "baseColor": [
+    0.9800000190734863,
+    0.7799999713897705,
+    0.05000000074505806,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_Band",
+   "baseColor": [
+    0.75,
+    0.10000000149011612,
+    0.10000000149011612,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_V_Chili",
+   "baseColor": [
+    0.800000011920929,
+    0.05999999865889549,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.7
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_01",
+   "baseMap": "T_BK_Veg_Corn_01_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_01_N"
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_02",
+   "baseMap": "T_BK_Veg_Corn_02_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_02_N"
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_03",
+   "baseMap": "T_BK_Veg_Corn_03_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_03_N"
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_04",
+   "baseMap": "T_BK_Veg_Corn_04_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_04_N"
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_05",
+   "baseMap": "T_BK_Veg_Corn_05_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_05_N"
+  },
+  {
+   "name": "MAT_TK_V_Corn__Veg_Corn_06",
+   "baseMap": "T_BK_Veg_Corn_06_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "normalMap": "T_BK_Veg_Corn_06_N"
+  },
+  {
+   "name": "MAT_TK_V_Garlic",
+   "baseColor": [
+    0.9300000071525574,
+    0.8999999761581421,
+    0.8399999737739563,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_V_GreenOnion",
+   "baseColor": [
+    0.2199999988079071,
+    0.6000000238418579,
+    0.18000000715255737,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_Husk",
+   "baseColor": [
+    0.36000001430511475,
+    0.550000011920929,
+    0.18000000715255737,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_V_Leaf",
+   "baseColor": [
+    0.20000000298023224,
+    0.44999998807907104,
+    0.15000000596046448,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_LemongrassBase",
+   "baseColor": [
+    0.8500000238418579,
+    0.8500000238418579,
+    0.6200000047683716,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_V_LemongrassTop",
+   "baseColor": [
+    0.4000000059604645,
+    0.6200000047683716,
+    0.25,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5
+  },
+  {
+   "name": "MAT_TK_V_Lime",
+   "baseColor": [
+    0.25,
+    0.6200000047683716,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_Mango",
+   "baseColor": [
+    0.949999988079071,
+    0.699999988079071,
+    0.07999999821186066,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_V_Onion",
+   "baseColor": [
+    0.75,
+    0.41999998688697815,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_OnionWhite",
+   "baseColor": [
+    0.949999988079071,
+    0.949999988079071,
+    0.8799999952316284,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_V_Orange",
+   "baseColor": [
+    0.9800000190734863,
+    0.41999998688697815,
+    0.019999999552965164,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_Pineapple__Fruit_Pineapple",
+   "baseMap": "T_BK_Fruit_Pineapple_BC",
+   "baseColor": [
+    1.0,
+    1.0,
+    1.0,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.3
+  },
+  {
+   "name": "MAT_TK_V_Potato",
+   "baseColor": [
+    0.550000011920929,
+    0.3799999952316284,
+    0.18000000715255737,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.15
+  },
+  {
+   "name": "MAT_TK_V_Shallot",
+   "baseColor": [
+    0.6200000047683716,
+    0.18000000715255737,
+    0.2800000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.55
+  },
+  {
+   "name": "MAT_TK_V_Stem",
+   "baseColor": [
+    0.3499999940395355,
+    0.30000001192092896,
+    0.11999999731779099,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.4
+  },
+  {
+   "name": "MAT_TK_VegRed",
+   "baseColor": [
+    0.6000000238418579,
+    0.07000000029802322,
+    0.03999999910593033,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6
+  },
+  {
+   "name": "MAT_TK_WallPlank",
+   "baseMap": "weathered_brown_planks_Diffuse_1k",
+   "baseColor": [
+    0.25999999046325684,
+    0.15000000596046448,
+    0.09000000357627869,
+    1
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.35,
+   "normalMap": "weathered_brown_planks_nor_gl_1k"
+  },
+  {
+   "name": "MAT_TK_Water",
+   "baseColor": [
+    0.699999988079071,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.95
+  },
+  {
+   "name": "MAT_TK_Zinc",
+   "baseColor": [
+    0.20000000298023224,
+    0.20999999344348907,
+    0.2199999988079071,
+    1.0
+   ],
+   "metallic": 0.699999988079071,
+   "smoothness": 0.35
+  }
+ ]
+}
