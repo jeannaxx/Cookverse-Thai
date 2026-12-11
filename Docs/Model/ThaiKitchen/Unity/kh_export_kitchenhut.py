@@ -63,8 +63,14 @@ def coll_objs(names):
         if c: out += [o for o in c.all_objects if o.type in ('MESH', 'ARMATURE', 'EMPTY')]
     return out
 animals = [o for o in sc.objects if o.name.startswith(('SM_KH_Fish_', 'SM_KH_Duck_'))]
+# ของในครัวเดิมที่ลิงก์ไว้ใต้ COL_KH_Hut (คอลเลกชัน COL_TK_*) ไม่ใส่ใน SM_KH_Hut:
+# ใน Unity ใช้ SM_TK_KitchenItems / SM_TK_Props เดิมอยู่แล้ว (เมนู Swap Scene To KitchenHut ลดลง 1 ม.)
+# ถ้าใส่ซ้ำจะได้ 2 ชุดทับกัน ผิวกระพริบเป็นปื้น
+LINKED = ('COL_TK_', 'COL_KH_LinkedProps')            # ลิงก์ของเดิมมาให้ดูใน Blender เท่านั้น
+def own_kh(o):
+    return any(not c.name.startswith(LINKED) for c in o.users_collection)
 GROUPS = {
-    'SM_KH_Hut': [o for o in coll_objs(['COL_KH_Hut']) if o.name not in COLLIDERS],
+    'SM_KH_Hut': [o for o in coll_objs(['COL_KH_Hut']) if o.name not in COLLIDERS and own_kh(o)],
     'SM_KH_Colliders': [o for o in sc.objects if o.name in COLLIDERS],
     'SM_KH_Yard': coll_objs(['COL_TK_Ground', 'COL_TK_Garden', 'COL_TK_Yard', 'COL_KH_Yard']),
     'SM_KH_Land': [o for o in coll_objs(['COL_KH_Land']) if o not in animals],

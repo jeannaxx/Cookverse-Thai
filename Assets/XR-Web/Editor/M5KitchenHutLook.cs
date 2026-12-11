@@ -49,8 +49,13 @@ public static class M5KitchenHutLook
         }
 
         RenderSettings.skybox = sky;
-        RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Skybox;
-        RenderSettings.ambientIntensity = 1.25f;
+        // แสงรอบตัวแบบไล่สี 3 ชั้น: ไม่ต้อง Generate Lighting ก่อน
+        // (แบบ Skybox ใน Unity 6 ต้อง bake ก่อน ไม่งั้นแสงรอบตัวเป็น 0 เงาดำสนิท)
+        RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Trilight;
+        RenderSettings.ambientSkyColor = new Color(0.78f, 0.83f, 0.92f);
+        RenderSettings.ambientEquatorColor = new Color(0.66f, 0.62f, 0.54f);
+        RenderSettings.ambientGroundColor = new Color(0.40f, 0.35f, 0.28f);
+        RenderSettings.ambientIntensity = 1f;
         RenderSettings.defaultReflectionMode = UnityEngine.Rendering.DefaultReflectionMode.Skybox;
         RenderSettings.reflectionIntensity = 0.8f;
 
@@ -67,6 +72,19 @@ public static class M5KitchenHutLook
             cam.farClipPlane = Mathf.Max(cam.farClipPlane, 800f);
             cam.clearFlags = CameraClearFlags.Skybox;
         }
+
+        // Scene view: เปิดท้องฟ้า + หมอก (ปุ่มเอฟเฟกต์บนแถบ Scene)
+        foreach (SceneView sv in SceneView.sceneViews)
+        {
+            sv.sceneViewState.showSkybox = true;
+            sv.sceneViewState.showFog = true;
+            sv.sceneLighting = true;
+            sv.Repaint();
+        }
+
+        foreach (var cam in Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            Debug.Log($"[KitchenHut] กล้อง {cam.name}: clear={cam.clearFlags} far={cam.farClipPlane}");
+        Debug.Log($"[KitchenHut] skybox={(RenderSettings.skybox ? RenderSettings.skybox.shader.name : "ไม่มี")}");
 
         DynamicGI.UpdateEnvironment();
         EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
