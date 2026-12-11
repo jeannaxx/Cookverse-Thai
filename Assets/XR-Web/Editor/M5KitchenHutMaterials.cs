@@ -24,6 +24,7 @@ public class M5KitchenHutMaterials : AssetPostprocessor
         public float smoothness = 0.5f;
         public bool alphaClip;
         public bool transparent;
+        public bool doubleSided;   // เห็นทั้ง 2 ด้าน (ภูเขา/แนวป่า ที่หน้าบางส่วนหันออกนอกบ้าน)
         public float[] emission;
     }
 
@@ -166,6 +167,8 @@ public class M5KitchenHutMaterials : AssetPostprocessor
             m.SetOverrideTag("RenderType", "Transparent");
             m.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Transparent;
         }
+
+        if (e.doubleSided) m.SetFloat("_Cull", 0f);
 
         if (e.emission != null && e.emission.Length >= 3)
         {

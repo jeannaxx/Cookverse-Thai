@@ -2019,9 +2019,9 @@
    "name": "MAT_TK_OldWoodDark",
    "baseMap": "brown_planks_05_Diffuse_1k",
    "baseColor": [
-    0.08799999952316284,
-    0.04749999940395355,
-    0.02474999986588955,
+    0.34,
+    0.13,
+    0.05,
     1
    ],
    "metallic": 0.0,
@@ -2613,9 +2613,9 @@
    "name": "MAT_TK_Timber",
    "baseMap": "brown_planks_05_Diffuse_1k",
    "baseColor": [
-    0.1599999964237213,
-    0.0949999988079071,
-    0.054999999701976776,
+    0.5,
+    0.19,
+    0.07,
     1
    ],
    "metallic": 0.0,

@@ -287,6 +287,7 @@ for o in ALL:
             if ec and es and es.default_value > 0 and max(ec.default_value[:3]) > 0:
                 e['emission'] = [float(c) * min(es.default_value, 4.0) for c in ec.default_value[:3]]
         if img: e['baseMap'] = os.path.splitext(bpy.path.basename(img.filepath) or img.name)[0]
+        if any(k in m.name for k in ('Mountains', 'ForestBelt', 'FarFields')): e['doubleSided'] = True   # some faces point away from the house
         entries[m.name] = (e, img)
 for img in used_imgs:
     if img.filepath.startswith(TEX): continue
@@ -302,6 +303,14 @@ for img in used_imgs:
         log('!! texture copy', img.name, ex)
 for e, img in entries.values():
     if img: e['baseMap'] = os.path.splitext(bpy.path.basename(img.filepath))[0]
+# Blender tints (image x colour via Mix nodes) are not readable here: reuse the ones the old ThaiHouse export recorded
+_oldj = os.path.join(os.path.dirname(OUT), 'ThaiHouse', 'ThaiHouse_Materials.json')
+if os.path.exists(_oldj):
+    _old = {x['name']: x for x in json.load(open(_oldj))['materials']}
+    for e, _ in entries.values():
+        o = _old.get(e['name'])
+        if o and e.get('baseMap') and e.get('baseColor') == [1, 1, 1, 1] and o.get('baseColor') and o['baseColor'][:3] != [1, 1, 1]:
+            e['baseColor'] = o['baseColor']
 with open(os.path.join(OUT, 'KitchenHut_Materials.json'), 'w') as f:
     json.dump({'materials': [e for e, _ in entries.values()]}, f, indent=1)
 
