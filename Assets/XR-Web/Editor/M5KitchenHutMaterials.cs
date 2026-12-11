@@ -11,6 +11,8 @@ public class M5KitchenHutMaterials : AssetPostprocessor
 {
     private const string Root = "Assets/XR-Web/Art/KitchenHut";
     private const string JsonPath = Root + "/KitchenHut_Materials.json";
+    // ตะกร้าเก็บผัก + ผักแบบทั้งชิ้น/หั่นแล้ว (Docs/Model/ThaiKitchen/Unity/kh_export_garden_items.py) · ชื่อซ้ำใช้ของเรือนครัว
+    private const string GardenJsonPath = Root + "/Garden/Garden_Materials.json";
     private const string MatDir = Root + "/Materials";
     private const string TexDir = Root + "/Textures";
 
@@ -32,7 +34,7 @@ public class M5KitchenHutMaterials : AssetPostprocessor
 
     static void OnPostprocessAllAssets(string[] imported, string[] deleted, string[] moved, string[] movedFrom)
     {
-        if (imported.Any(p => p.Replace('\\', '/') == JsonPath))
+        if (imported.Any(p => p.Replace('\\', '/') == JsonPath || p.Replace('\\', '/') == GardenJsonPath))
             EditorApplication.delayCall += Build;
     }
 
@@ -42,6 +44,13 @@ public class M5KitchenHutMaterials : AssetPostprocessor
         var json = AssetDatabase.LoadAssetAtPath<TextAsset>(JsonPath);
         if (json == null) { Debug.LogWarning("ไม่พบ " + JsonPath); return; }
         var manifest = JsonUtility.FromJson<Manifest>(json.text);
+        var gardenJson = AssetDatabase.LoadAssetAtPath<TextAsset>(GardenJsonPath);
+        if (gardenJson != null)
+        {
+            var names = new System.Collections.Generic.HashSet<string>(manifest.materials.Select(e => e.name));
+            var extra = JsonUtility.FromJson<Manifest>(gardenJson.text).materials.Where(e => !names.Contains(e.name));
+            manifest.materials = manifest.materials.Concat(extra).ToArray();
+        }
         var shader = Shader.Find("Universal Render Pipeline/Lit");
         if (shader == null) { Debug.LogError("ไม่พบ shader URP Lit"); return; }
 

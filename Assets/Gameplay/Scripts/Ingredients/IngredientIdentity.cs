@@ -22,6 +22,8 @@ public class IngredientIdentity : MonoBehaviour
     [Header("Cut Visual")]
     [Tooltip("ขนาดหลังหั่นเทียบกับก้อนเดิม (1 = เท่าเดิม) · ไก่ใช้ 0.55 ให้เป็นชิ้นพอคำ ไม่ล้นกระทะ 28 ซม.")]
     [SerializeField, Range(0.3f, 1f)] private float cutSizeMultiplier = 1f;
+    [Tooltip("โมเดลตอนหั่น/ทุบ/ตำแล้ว (FBX จาก Blender เช่น SM_TK_Ing_Lemongrass_Bruised) · ไม่ใส่ = แบ่งเป็น 3 ชิ้นแบบเดิม")]
+    [SerializeField] private GameObject preparedPrefab;
 
     private Transform initialParent;
     private Vector3 initialLocalPosition;
@@ -198,6 +200,7 @@ public class IngredientIdentity : MonoBehaviour
         }
         currentState = IngredientState.Raw;
         ClearStateVisual();
+        if (TryGetComponent(out GardenPickPull pull)) pull.ResetPull();
 
         RestoreInitialPose();
         if (Application.isPlaying && isActiveAndEnabled)
@@ -325,6 +328,27 @@ public class IngredientIdentity : MonoBehaviour
 
         if (wholeRenderer == null || wholeFilter == null)
         {
+            return;
+        }
+
+        // มีโมเดลแบบเตรียมแล้ว: วางกองนั้นตั้งตรงบนจุดต่ำสุดของชิ้นเดิม แล้วซ่อนชิ้นเดิม
+        if (preparedPrefab != null)
+        {
+            Bounds wb = wholeRenderer.bounds;
+            GameObject prepared = Instantiate(preparedPrefab, transform);
+            prepared.name = "Prepared";
+            foreach (Collider c in prepared.GetComponentsInChildren<Collider>(true))
+            {
+                if (Application.isPlaying) Destroy(c); else DestroyImmediate(c);
+            }
+            prepared.transform.SetPositionAndRotation(
+                new Vector3(wb.center.x, wb.min.y, wb.center.z),
+                Quaternion.Euler(0f, transform.eulerAngles.y, 0f));
+            Vector3 ls = transform.lossyScale;
+            prepared.transform.localScale = new Vector3(1f / ls.x, 1f / ls.y, 1f / ls.z);
+            cutPieces.Add(prepared);
+            wholeRenderer.enabled = false;
+            hiddenWholeRenderer = wholeRenderer;
             return;
         }
 

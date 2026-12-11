@@ -23,6 +23,7 @@ public class GardenPickPhysics : MonoBehaviour
     private void OnReleased(SelectExitEventArgs args)
     {
         if (body == null || grab.isSelected) return;          // ส่งต่ออีกมือ: ยังถืออยู่
+        if (TryGetComponent(out GardenPickPull pull) && !pull.Detached) return;   // ยังไม่หลุดจากต้น: GardenPickPull พากลับที่เดิม
         body.isKinematic = false;
         body.useGravity = true;
         body.collisionDetectionMode = CollisionDetectionMode.ContinuousSpeculative;   // ชิ้นเล็ก ไม่ให้ตกทะลุพื้น

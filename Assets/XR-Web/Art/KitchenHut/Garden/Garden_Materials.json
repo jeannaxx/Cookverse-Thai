@@ -1,0 +1,145 @@
+{
+ "materials": [
+  {
+   "name": "MAT_TK_Basket_Weave",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Basket_Weave_BC",
+   "normalMap": "T_TK_Basket_Weave_N"
+  },
+  {
+   "name": "MAT_TK_Basket_Rattan",
+   "metallic": 0.0,
+   "smoothness": 0.6,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Basket_Rattan_BC"
+  },
+  {
+   "name": "MAT_TK_Basket_Cloth",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Basket_Cloth_BC",
+   "doubleSided": true
+  },
+  {
+   "name": "MAT_TK_V_Chili",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "baseColor": [
+    0.800000011920929,
+    0.05999999865889549,
+    0.03999999910593033,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_ChiliGreen",
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "baseColor": [
+    0.11999999731779099,
+    0.4000000059604645,
+    0.05000000074505806,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Ing_Atlas",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_TK_Ing_Atlas_BC"
+  },
+  {
+   "name": "MAT_TK_GardenAtlas",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_GardenAtlas_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_Galangal",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "baseColor": [
+    0.41999998688697815,
+    0.27000001072883606,
+    0.1599999964237213,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_GalangalPink",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.6000000238418579,
+    0.20000000298023224,
+    0.25,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_V_Stem",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    0.3499999940395355,
+    0.30000001192092896,
+    0.11999999731779099,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_V_Lime",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    0.25,
+    0.6200000047683716,
+    0.07999999821186066,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_Luffa",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Garden_Luffa_BC"
+  }
+ ]
+}

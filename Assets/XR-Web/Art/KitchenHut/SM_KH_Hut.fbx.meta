@@ -224,6 +224,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_TK_V_Lime
     second: {fileID: 2100000, guid: b9d8859e58f67473a977e77150565829, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Stem
+    second: {fileID: 2100000, guid: 538d214e2ba344fc0859c9517f234e2f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

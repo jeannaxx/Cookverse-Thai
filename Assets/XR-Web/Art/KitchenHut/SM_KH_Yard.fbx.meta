@@ -57,6 +57,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_Arbor
+    second: {fileID: 2100000, guid: 59a05731ec6294ffaa055eed7805d4cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_KHB_Garden_Plants_R1
     second: {fileID: 2100000, guid: 1174eb3182266421fa5c6548ee684f9c, type: 2}
   - first:
@@ -64,6 +69,21 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_KHB_Garden_Plants_R3
     second: {fileID: 2100000, guid: 25b13cf19b0bd4a858223d37f46cbbc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_RaisedBed
+    second: {fileID: 2100000, guid: edbb734cbb095412fb0da9384d0ded63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_RaisedBed_02
+    second: {fileID: 2100000, guid: eed61a614efb84bea9e1c9a88b6a25d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_RaisedBed_03
+    second: {fileID: 2100000, guid: bd945ba08c4f6417f82b7007c3a1c7b3, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -117,6 +137,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Cucumber
+    second: {fileID: 2100000, guid: 0cfa9a1fea08b4846afaf4306b3497d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_TK_Garden_Flower
     second: {fileID: 2100000, guid: 13a8c76dc3704445cb725da8b75cd75f, type: 2}
   - first:
@@ -129,6 +154,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_TK_Garden_GalangalPink
     second: {fileID: 2100000, guid: 61e61fc8498e34399b15e2903e335fa8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Luffa
+    second: {fileID: 2100000, guid: 57deb60940cbb45f8ae46d9938430db8, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -162,6 +192,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_VineLeaf
+    second: {fileID: 2100000, guid: 95e80dd37ee414d1d83cc903a08c32d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Ing_Atlas
+    second: {fileID: 2100000, guid: 0c9c31508173b4d16a4890b9381c8633, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_TK_V_Chili
     second: {fileID: 2100000, guid: d7a17eba052e74c00a12c57807022dee, type: 2}
   - first:
@@ -169,6 +209,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_TK_V_Lime
     second: {fileID: 2100000, guid: b9d8859e58f67473a977e77150565829, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Stem
+    second: {fileID: 2100000, guid: 538d214e2ba344fc0859c9517f234e2f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

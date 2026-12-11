@@ -434,58 +434,6 @@
    "baseMap": "T_KH_SM_KH_CalendarHanger_BC"
   },
   {
-   "name": "MAT_KHB_RockingChair",
-   "metallic": 0.0,
-   "smoothness": 0.15,
-   "baseColor": [
-    1,
-    1,
-    1,
-    1
-   ],
-   "baseMap": "T_KH_SM_KH_RockingChair_BC"
-  },
-  {
-   "name": "MAT_KHB_RockingChairCushion",
-   "metallic": 0.0,
-   "smoothness": 0.1,
-   "baseColor": [
-    1,
-    1,
-    1,
-    1
-   ],
-   "baseMap": "T_KH_SM_KH_RockingChairCushion_BC"
-  },
-  {
-   "name": "MAT_KHB_LampPosts",
-   "metallic": 0.0,
-   "smoothness": 0.15,
-   "baseColor": [
-    1,
-    1,
-    1,
-    1
-   ],
-   "baseMap": "T_KH_SM_KH_LampPosts_BC"
-  },
-  {
-   "name": "MAT_KH_LampGlow",
-   "metallic": 0.0,
-   "smoothness": 0.4,
-   "baseColor": [
-    1.0,
-    0.7799999713897705,
-    0.44999998807907104,
-    1.0
-   ],
-   "emission": [
-    3.0,
-    1.8600000143051147,
-    0.8400000035762787
-   ]
-  },
-  {
    "name": "MAT_KH_WoodDark",
    "metallic": 0.0,
    "smoothness": 0.15,
@@ -533,13 +481,26 @@
    "baseMap": "T_KH_SM_KH_Bananas_BC"
   },
   {
-   "name": "MAT_TK_Garden_BasilFlower",
+   "name": "MAT_TK_Ing_Atlas",
    "metallic": 0.0,
    "smoothness": 0.5,
    "baseColor": [
-    0.4000000059604645,
-    0.1599999964237213,
-    0.5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_TK_Ing_Atlas_BC"
+  },
+  {
+   "name": "MAT_TK_V_Stem",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    0.3499999940395355,
+    0.30000001192092896,
+    0.11999999731779099,
     1.0
    ]
   },
@@ -574,17 +535,6 @@
     0.11999999731779099,
     0.4000000059604645,
     0.05000000074505806,
-    1.0
-   ]
-  },
-  {
-   "name": "MAT_TK_Dec_Tomato",
-   "metallic": 0.0,
-   "smoothness": 0.7,
-   "baseColor": [
-    0.800000011920929,
-    0.10000000149011612,
-    0.05999999865889549,
     1.0
    ]
   },
@@ -644,40 +594,6 @@
    ]
   },
   {
-   "name": "MAT_TK_Garden_OnionWhite",
-   "metallic": 0.0,
-   "smoothness": 0.5,
-   "baseColor": [
-    0.8500000238418579,
-    0.8500000238418579,
-    0.75,
-    1.0
-   ]
-  },
-  {
-   "name": "MAT_TK_Garden_Shallot",
-   "metallic": 0.0,
-   "smoothness": 0.55,
-   "baseColor": [
-    0.5,
-    0.18000000715255737,
-    0.20000000298023224,
-    1.0
-   ]
-  },
-  {
-   "name": "MAT_TK_WallPlank",
-   "metallic": 0.0,
-   "smoothness": 0.3,
-   "baseColor": [
-    0.25999999046325684,
-    0.15000000596046448,
-    0.09000000357627869,
-    1
-   ],
-   "baseMap": "weathered_brown_planks_Diffuse_1k"
-  },
-  {
    "name": "MAT_KHB_Garden_Plants_R3",
    "metallic": 0.0,
    "smoothness": 0.45,
@@ -732,6 +648,111 @@
     0.07999999821186066,
     1.0
    ]
+  },
+  {
+   "name": "MAT_KHB_Garden_RaisedBed",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_RaisedBed_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_Luffa",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Garden_Luffa_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_Cucumber",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_Garden_Cucumber_BC"
+  },
+  {
+   "name": "MAT_KHB_Garden_Arbor",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_Arbor_BC"
+  },
+  {
+   "name": "MAT_TK_Dec_Tomato",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "baseColor": [
+    0.800000011920929,
+    0.10000000149011612,
+    0.05999999865889549,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_OnionWhite",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.8500000238418579,
+    0.8500000238418579,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_BasilFlower",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.4000000059604645,
+    0.1599999964237213,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_KHB_Garden_RaisedBed_02",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_RaisedBed_02_BC"
+  },
+  {
+   "name": "MAT_KHB_Garden_RaisedBed_03",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_RaisedBed_03_BC"
   },
   {
    "name": "MAT_TK_Bamboo",
@@ -1342,6 +1363,19 @@
    ],
    "alphaClip": true,
    "baseMap": "T_TK_BananaAtlas_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_VineLeaf",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_TK_Garden_VineLeaf_BC"
   }
  ]
 }

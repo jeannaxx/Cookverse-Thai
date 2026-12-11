@@ -63,7 +63,8 @@ public class M5KitchenHutImport : AssetPostprocessor
         var ti = (TextureImporter)assetImporter;
         string name = System.IO.Path.GetFileNameWithoutExtension(assetPath);
         if (name.EndsWith("_N") || name.Contains("_nor_gl")) ti.textureType = TextureImporterType.NormalMap;
-        else if (name.Contains("_A_BC") || name.Contains("BananaAtlas") || name.Contains("RiceBlades")) ti.alphaIsTransparency = true;
+        else if (name.Contains("_A_BC") || name.Contains("BananaAtlas") || name.Contains("RiceBlades")
+                 || name.Contains("GardenAtlas") || name.Contains("Ing_Atlas") || name.Contains("VineLeaf")) ti.alphaIsTransparency = true;
     }
 
     // ทางลาด: เหลือแค่ collider ไม่ต้องเห็น
