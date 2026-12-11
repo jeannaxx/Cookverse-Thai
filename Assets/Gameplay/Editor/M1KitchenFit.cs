@@ -110,14 +110,13 @@ public static class M1KitchenFit
         }
 
         // ---------- 4) ไก่ในตู้เย็น · กระเทียมในตะกร้าผัก ----------
-        Place(Find("Chicken_Collectible"), H("SM_TK_Box_Chicken"), 0.03f, log, "ไก่อยู่ในตู้เย็น");
+        // ใช้โมเดลไก่/กระเทียมที่ปั้นใหม่ แทนกล่องสี่เหลี่ยมเดิม และวางตรงที่โมเดลอยู่ในบ้าน
+        if (UseHouseMesh(Find("Chicken_Collectible"), H("SM_TK_Meat_ChickenBreast_01")))
+            log.Add("ไก่ใช้โมเดลใหม่ (อกไก่ในกล่องในตู้เย็น)");
+        int garlic = 0;
         for (int i = 1; i <= 3; i++)
-        {
-            Transform garlicHouse = H($"SM_TK_Veg_Garlic_0{i}");
-            Place(Find($"Garlic_Collectible_{i}"), garlicHouse, 0.005f, null, null);
-            if (garlicHouse != null) Hide(garlicHouse);
-        }
-        log.Add("กระเทียมอยู่ในตะกร้าผักหน้าครัว");
+            if (UseHouseMesh(Find($"Garlic_Collectible_{i}"), H($"SM_TK_Veg_Garlic_0{i}"))) garlic++;
+        if (garlic > 0) log.Add($"กระเทียม {garlic} หัวใช้โมเดลใหม่ (ตะกร้าผักหน้าครัว)");
 
         // ---------- 5) จุดเก็บวัตถุดิบ (เคาน์เตอร์ล้าง ฝั่งที่ว่าง) · จุดเสิร์ฟ (โต๊ะเตี้ย) ----------
         Transform zone = Find("CollectionZone_Krapow"), counter = H("SM_TK_WashCounter"), trough = H("SM_TK_WashTrough");
@@ -292,6 +291,47 @@ public static class M1KitchenFit
         int thinI = System.Array.IndexOf(len, len.Min());
         if (thinI == longI) thinI = (longI + 1) % 3;
         return Quaternion.LookRotation(axes[longI], axes[thinI]);
+    }
+
+    // วัตถุดิบที่ตัวมันเองเป็นกล่อง (MeshFilter บนตัว): เปลี่ยน mesh/วัสดุเป็นโมเดลบ้าน ย้ายไปตรงโมเดลบ้าน ปรับ BoxCollider ตาม mesh
+    // ระบบหั่น (IngredientIdentity.CreateCutPieces) ใช้ mesh เดียวกันนี้แบ่งเป็นชิ้น
+    private static bool UseHouseMesh(Transform item, Transform houseObj)
+    {
+        if (item == null || houseObj == null) return false;
+        var mf = item.GetComponent<MeshFilter>();
+        var mr = item.GetComponent<MeshRenderer>();
+        var hf = houseObj.GetComponent<MeshFilter>();
+        var hr = houseObj.GetComponent<MeshRenderer>();
+        if (mf == null || mr == null || hf == null || hr == null || hf.sharedMesh == null) return false;
+
+        Undo.RecordObject(mf, "Fit Kitchen");
+        Undo.RecordObject(mr, "Fit Kitchen");
+        Undo.RecordObject(item, "Fit Kitchen");
+        mf.sharedMesh = hf.sharedMesh;
+        mr.sharedMaterials = hr.sharedMaterials;
+        mr.enabled = true;
+        item.SetPositionAndRotation(houseObj.position, houseObj.rotation);
+        Vector3 ps = item.parent != null ? item.parent.lossyScale : Vector3.one, hs = houseObj.lossyScale;
+        item.localScale = new Vector3(hs.x / ps.x, hs.y / ps.y, hs.z / ps.z);
+
+        var box = item.GetComponent<BoxCollider>();
+        if (box != null)
+        {
+            Undo.RecordObject(box, "Fit Kitchen");
+            Bounds b = hf.sharedMesh.bounds;
+            box.center = b.center;
+            // ชิ้นบางมาก (อกไก่ 3 ซม.) ให้หนาขึ้นนิด จับง่าย
+            Vector3 world = Vector3.Scale(b.size, Abs(item.lossyScale));
+            Vector3 minWorld = Vector3.Max(world, Vector3.one * 0.04f);
+            box.size = new Vector3(b.size.x * minWorld.x / Mathf.Max(world.x, 1e-5f),
+                                   b.size.y * minWorld.y / Mathf.Max(world.y, 1e-5f),
+                                   b.size.z * minWorld.z / Mathf.Max(world.z, 1e-5f));
+        }
+
+        // เอาโมเดลเก่าที่วางทับไว้ (Meshy) ออก
+        foreach (var m in item.GetComponentsInChildren<M5KitchenDressed>(true)) Undo.DestroyObjectImmediate(m.gameObject);
+        Hide(houseObj);
+        return true;
     }
 
     private static void Place(Transform item, Transform houseObj, float lift, List<string> log, string msg)

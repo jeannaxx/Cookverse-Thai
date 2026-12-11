@@ -328,7 +328,9 @@ public class IngredientIdentity : MonoBehaviour
             return;
         }
 
-        Vector3 size = transform.lossyScale;
+        // ใช้ขนาดจริงของ mesh (กล่อง primitive ขนาด 1 หน่วย หรือโมเดลจาก Blender ที่เป็นเมตร) ไม่ใช่แค่ scale
+        Bounds mb = wholeFilter.sharedMesh != null ? wholeFilter.sharedMesh.bounds : new Bounds(Vector3.zero, Vector3.one);
+        Vector3 size = Vector3.Scale(mb.size, transform.lossyScale);
         int axis = size.x >= size.y && size.x >= size.z ? 0 : size.y >= size.z ? 1 : 2;
 
         for (int i = 0; i < CutPieceCount; i++)
@@ -338,10 +340,12 @@ public class IngredientIdentity : MonoBehaviour
             piece.AddComponent<MeshFilter>().sharedMesh = wholeFilter.sharedMesh;
             piece.AddComponent<MeshRenderer>().sharedMaterials = wholeRenderer.sharedMaterials;
 
-            Vector3 position = Vector3.zero;
+            // ชิ้นละ 28% ของความยาว เรียงห่างกัน 36% · ย่อรอบกลาง mesh (จุดหมุนของโมเดลอาจไม่อยู่กลาง)
             Vector3 scale = Vector3.one * 0.95f;
-            position[axis] = (i - 1) * 0.36f;
             scale[axis] = 0.28f;
+            Vector3 target = mb.center;
+            target[axis] += (i - 1) * 0.36f * mb.size[axis];
+            Vector3 position = target - Vector3.Scale(scale, mb.center);
             piece.transform.localPosition = position;
             piece.transform.localScale = scale;
             cutPieces.Add(piece);
