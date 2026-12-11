@@ -279,6 +279,13 @@ for o in ALL:
         e = {'name': m.name, 'metallic': 0.0, 'smoothness': 0.3}
         if b:
             bc = list(b.inputs['Base Color'].default_value)
+            if b.inputs['Base Color'].is_linked and not img:
+                # สีจากโหนด RGB/Mix (ไม่ใช่ภาพ): อ่านสีที่ตั้งไว้ ไม่งั้นได้เทา 0.8 ค่าเริ่มต้น (รั้วไม้เป็นสีเทา)
+                fn = b.inputs['Base Color'].links[0].from_node
+                if fn.type == 'RGB': bc = list(fn.outputs[0].default_value)
+                else:
+                    cols = [i.default_value for i in fn.inputs if i.type == 'RGBA' and not i.is_linked]
+                    if cols: bc = list(cols[0])
             e['baseColor'] = [1, 1, 1, 1] if img else bc
             e['metallic'] = float(b.inputs['Metallic'].default_value) if not b.inputs['Metallic'].is_linked else 0.0
             r = b.inputs['Roughness'].default_value if not b.inputs['Roughness'].is_linked else 0.7

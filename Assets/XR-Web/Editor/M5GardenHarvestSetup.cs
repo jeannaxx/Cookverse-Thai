@@ -18,6 +18,7 @@ public static class M5GardenHarvestSetup
 {
     private const string GardenDir = "Assets/XR-Web/Art/KitchenHut/Garden/";
     private const string SpotName = "HarvestBasketSpot";
+    private const string AuntPrefab = "Assets/Gameplay/Characters/AuntSaeng/AuntSaeng.prefab";
 
     private class Kind
     {
@@ -80,6 +81,8 @@ public static class M5GardenHarvestSetup
         {
             var m = PickName.Match(t.name);
             if (!m.Success || !Kinds.TryGetValue(m.Groups[1].Value, out Kind k)) continue;
+            // พริกที่เก็บได้อยู่ในกระบะยกสูง (SM_TK_Garden_RaisedPlants) · พวงพริกในแปลงดินเป็นของตกแต่ง
+            if (k.legacy == "Chili" && (t.parent == null || t.parent.name != "SM_TK_Garden_RaisedPlants")) { Strip(t.gameObject); continue; }
             var go = t.gameObject;
             var mf = go.GetComponent<MeshFilter>();
             if (mf == null || mf.sharedMesh == null) continue;
@@ -193,6 +196,14 @@ public static class M5GardenHarvestSetup
         log.Add($"ตะกร้าไม้ไผ่สานข้างป้า ({p.x:0.00}, {p.y:0.00}, {p.z:0.00}) · ซ่อนจนรับภารกิจ");
     }
 
+    // ล้างของที่เคยใส่ผิดชิ้น (กดเมนูรอบแรกใส่ให้พริกตกแต่งด้วย)
+    private static void Strip(GameObject g)
+    {
+        foreach (var c in new Component[] { g.GetComponent<GardenPickPull>(), g.GetComponent<GardenPickPhysics>(), g.GetComponent<IngredientIdentity>(),
+                                            g.GetComponent<XRGrabInteractable>(), g.GetComponent<BoxCollider>(), g.GetComponent<Rigidbody>() })
+            if (c != null) Undo.DestroyObjectImmediate(c);
+    }
+
     private static T Get<T>(GameObject g) where T : Component
     {
         var c = g.GetComponent<T>();
@@ -212,7 +223,18 @@ public static class M5GardenHarvestSetup
     private static void PlaceAunt(System.Func<string, Transform> Find, List<string> log)
     {
         Transform spot = Find("EMPTY_KH_AuntSpot"), look = Find("EMPTY_KH_AuntLook"), aunt = Find("AuntSaeng");
-        if (spot == null || look == null || aunt == null) { log.Add("ไม่พบป้าแสงหรือจุด EMPTY_KH_AuntSpot ไม่ได้ย้ายป้า"); return; }
+        if (spot == null || look == null) { log.Add("ไม่พบจุด EMPTY_KH_AuntSpot ไม่ได้ย้ายป้า"); return; }
+        if (aunt == null)
+        {
+            // ฉากทดสอบบ้าน (ThaiHouse_Test) ไม่มีป้า: วาง prefab ป้าแสงไว้ดูตำแหน่ง (มีแค่ท่าทาง ไม่มีระบบภารกิจ)
+            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(AuntPrefab);
+            if (prefab == null) { log.Add("ไม่พบ " + AuntPrefab); return; }
+            var go = (GameObject)PrefabUtility.InstantiatePrefab(prefab, spot.gameObject.scene);
+            go.name = "AuntSaeng";
+            Undo.RegisterCreatedObjectUndo(go, "Garden Harvest");
+            aunt = go.transform;
+            log.Add("ฉากนี้ไม่มีป้าแสง: วาง prefab ป้าไว้ให้ดูตำแหน่ง");
+        }
 
         Vector3 fwd = look.position - spot.position; fwd.y = 0f; fwd.Normalize();
         Undo.RecordObject(aunt, "Garden Harvest");

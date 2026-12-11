@@ -29,9 +29,16 @@ public static class M5KitchenHutSwap
 
         M5KitchenHutMaterials.Build();
 
+        // ฉากเกม (GameplayTest_M1) วางบ้าน ThaiHouse ไว้ที่ (8.9, 0, -0.5) หมุน 180° · ฉากทดสอบวางที่ (0,0,0)
+        // ของใหม่ทุกชิ้นวางตามบ้านเดิม จะได้ซ้อนตรงกัน
+        var houseGo = Find("ThaiHouse");
+        Vector3 basePos = houseGo != null ? houseGo.transform.position : Vector3.zero;
+        Quaternion baseRot = houseGo != null ? houseGo.transform.rotation : Quaternion.identity;
+
         var json = AssetDatabase.LoadAssetAtPath<TextAsset>(Root + "KitchenHut_OldParts.json");
         var old = json != null ? JsonUtility.FromJson<OldParts>(json.text) : new OldParts { linkedProps = new string[0] };
         var keep = new HashSet<string>(old.linkedProps ?? new string[0]);
+        Vector3 lowered = basePos + Vector3.up * old.offsetY;
 
         foreach (var n in OldHidden)
         {
@@ -41,12 +48,12 @@ public static class M5KitchenHutSwap
 
         // ของในครัวเดิม: ลดลงตามพื้นใหม่
         var items = Find("SM_TK_KitchenItems");
-        if (items != null) { Undo.RecordObject(items.transform, "Swap KitchenHut"); items.transform.position = new Vector3(0, old.offsetY, 0); }
+        if (items != null) { Undo.RecordObject(items.transform, "Swap KitchenHut"); items.transform.SetPositionAndRotation(lowered, baseRot); }
         var props = Find("SM_TK_Props");
         if (props != null)
         {
             Undo.RecordObject(props.transform, "Swap KitchenHut");
-            props.transform.position = new Vector3(0, old.offsetY, 0);
+            props.transform.SetPositionAndRotation(lowered, baseRot);
             foreach (Transform c in props.transform)
             {
                 bool used = c.GetComponentsInChildren<Transform>(true).Any(t => keep.Contains(t.name));
@@ -68,7 +75,7 @@ public static class M5KitchenHutSwap
             var asset = AssetDatabase.LoadAssetAtPath<GameObject>(Root + n + ".fbx");
             if (asset == null) { Debug.LogWarning("[KitchenHut] ไม่พบ " + Root + n + ".fbx"); continue; }
             var go = (GameObject)PrefabUtility.InstantiatePrefab(asset, scene);
-            go.transform.SetPositionAndRotation(Vector3.zero, Quaternion.identity);
+            go.transform.SetPositionAndRotation(basePos, baseRot);
             Undo.RegisterCreatedObjectUndo(go, "Swap KitchenHut");
             if (n == "SM_KH_Hut" || n == "SM_KH_Colliders") GameObjectUtility.SetStaticEditorFlags(go, StaticEditorFlags.ContributeGI | StaticEditorFlags.BatchingStatic);
             if (n == "SM_KH_Animals")

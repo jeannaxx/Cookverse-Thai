@@ -11,6 +11,9 @@ public class M5KitchenHutImport : AssetPostprocessor
 {
     private const string Root = "Assets/XR-Web/Art/KitchenHut/";
 
+    // เปลี่ยนเลขเมื่อแก้กฎ import: Unity จะ import FBX ในโฟลเดอร์ใหม่เอง (2 = ใส่ collider พื้นลาน/รั้ว)
+    public override uint GetVersion() => 2;
+
     private static bool InRoot(string path) => path.Replace('\\', '/').StartsWith(Root);
 
     void OnPreprocessModel()
@@ -67,11 +70,29 @@ public class M5KitchenHutImport : AssetPostprocessor
                  || name.Contains("GardenAtlas") || name.Contains("Ing_Atlas") || name.Contains("VineLeaf")) ti.alphaIsTransparency = true;
     }
 
+    // พื้นให้ผู้เล่นยืน/ผักตกลงได้: ลาน ลานบ้านรอบเรือน กระบะผัก แปลงดิน รั้ว (กันเดินออกนอกสวน)
+    // ไม่ใส่ทั้งไฟล์: ต้นไม้ ใบไม้ ทุ่งนา มีเป็นแสนสามเหลี่ยม ใส่ collider แล้วหนัก
+    private static readonly string[] WalkPrefixes =
+    {
+        "SM_TK_Ground", "SM_KH_YardGround", "SM_TK_Garden_RaisedBed", "SM_KH_SoilBeds", "SM_TK_Fence", "SM_TK_YardGate", "SM_KH_PondBank", "SM_KH_PondMud", "SM_KH_PondPier",
+    };
+
     // ทางลาด: เหลือแค่ collider ไม่ต้องเห็น
     void OnPostprocessModel(GameObject root)
     {
         if (!InRoot(assetPath)) return;
-        if (System.IO.Path.GetFileNameWithoutExtension(assetPath) != "SM_KH_Colliders") return;
+        string file = System.IO.Path.GetFileNameWithoutExtension(assetPath);
+        if (file == "SM_KH_Yard" || file == "SM_KH_Land")
+        {
+            foreach (var mf in root.GetComponentsInChildren<MeshFilter>(true))
+            {
+                string n = mf.gameObject.name;
+                if (!System.Array.Exists(WalkPrefixes, p => n.StartsWith(p)) || n.EndsWith("_Alpha")) continue;
+                if (mf.GetComponent<MeshCollider>() == null) mf.gameObject.AddComponent<MeshCollider>().sharedMesh = mf.sharedMesh;
+            }
+            return;
+        }
+        if (file != "SM_KH_Colliders") return;
         foreach (var r in root.GetComponentsInChildren<MeshRenderer>(true)) Object.DestroyImmediate(r);
     }
 }
