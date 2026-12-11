@@ -1,0 +1,334 @@
+fileFormatVersion: 2
+guid: 3f3847f660c9b4be6abf69e53336f49e
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Bargeboard
+    second: {fileID: 2100000, guid: 5df1fcef87e3f4623bb78c20c609d250, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Calendar
+    second: {fileID: 2100000, guid: 0315484bac94242ad8eaeb8fb0f63f4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_CalendarHanger
+    second: {fileID: 2100000, guid: dbe606926aecb4cb49aa2f95b690aa9a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Chan
+    second: {fileID: 2100000, guid: eaa29040c8e4045f0b5f4b02093813b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ChanFrame
+    second: {fileID: 2100000, guid: 979323dbedd1e4c9db4393baa62832ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ChanLow
+    second: {fileID: 2100000, guid: 38870f4f412d4428ea663a360e679f27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ChanRail
+    second: {fileID: 2100000, guid: 82d44ffcfc84740949d517847d7e1bff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Curtain
+    second: {fileID: 2100000, guid: d92c843a425064304b099383e49d2f8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Cushion
+    second: {fileID: 2100000, guid: 0c59b4909493247cebcc90f78ba4a16d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Door_L
+    second: {fileID: 2100000, guid: 2dd8260c487a54cd5a09e2f15f09ed37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Door_R
+    second: {fileID: 2100000, guid: c869cf59f779642b6bdec56d6cba1b89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Flap_Garden
+    second: {fileID: 2100000, guid: 3a357588f20d048918cabbdb0d7c36ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Flap_Garden_Prop
+    second: {fileID: 2100000, guid: 4e181e8a6482848dea17466cd5a6ff3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Flap_Hearth
+    second: {fileID: 2100000, guid: fe6908cde7bf54dab8dc7dd5d86659eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Flap_Hearth_Prop
+    second: {fileID: 2100000, guid: 4516ad1f6c4af41ab8bc9e90ae42848b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Floor
+    second: {fileID: 2100000, guid: 631efc5d7959740f09ee2fcf930fe0f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_FlowerPots
+    second: {fileID: 2100000, guid: ff1601a68fb804b39ac160633f2b7039, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Frames
+    second: {fileID: 2100000, guid: 772eb03a7a5194d3a989e8f936675e35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_LampPosts
+    second: {fileID: 2100000, guid: e8bf780d41d454218b379d4ed8fa2598, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Ledge
+    second: {fileID: 2100000, guid: da3b23c5b9f264afaa62d9abfc61c427, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_LowTable
+    second: {fileID: 2100000, guid: 6f704ffbebd234965bedb1eb34466ab1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Portulaca_FlowerCenter
+    second: {fileID: 2100000, guid: aa822cba4ed5641b1b5f735b5a634d51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Portulaca_Flower_Orange
+    second: {fileID: 2100000, guid: de74b4c3df9c44ead9337a57d2760446, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Portulaca_Flower_Pink
+    second: {fileID: 2100000, guid: 8337809f1381049eb86ad8b877c5c4d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Portulaca_Flower_Yellow
+    second: {fileID: 2100000, guid: b62fd080a686141168a9180a401ead30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Posts
+    second: {fileID: 2100000, guid: 8ea5d456e1ad14bb7b827dbd6557f202, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_RockingChair
+    second: {fileID: 2100000, guid: 2f501c182cdb4425f8e0bdd8df1ca10c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_RockingChairCushion
+    second: {fileID: 2100000, guid: 343f57ee5a248425082a75b29e527432, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Roof
+    second: {fileID: 2100000, guid: 7dcf14513e8eb47fba9ebf3aa3d9e1ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Shutter_N_L
+    second: {fileID: 2100000, guid: 250ac5aad3cae46b0af1e767f3163a14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Shutter_N_R
+    second: {fileID: 2100000, guid: c94226ef816a641b0a374caa089814f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Shutter_S_L
+    second: {fileID: 2100000, guid: 8fa008d53071447959b95e480a01af0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Shutter_S_R
+    second: {fileID: 2100000, guid: 3203d5a049ac34eca91735559ea9001b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Skirt
+    second: {fileID: 2100000, guid: 5b673e48a4c3c4cac8900d2c323b7f74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Suea
+    second: {fileID: 2100000, guid: 0830cef67e2ed4510a15a3edae0658f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Walls
+    second: {fileID: 2100000, guid: 3b1849d4e3ea24e9dbfaf5289ab5fdea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KH_Calendar
+    second: {fileID: 2100000, guid: 3612a914ee0ae41b999b5bae7c66b9b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KH_LampGlow
+    second: {fileID: 2100000, guid: 7f54696eece1c402dac58449644b2b67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Dec_Tomato
+    second: {fileID: 2100000, guid: 32183d5b01fb849898f593c792e7b52d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_EggShell
+    second: {fileID: 2100000, guid: 1f9a5425edece48e2ae0f349ab240afa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GardenAtlas
+    second: {fileID: 2100000, guid: cde079c8545cc44c78795822d15a5f53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Soil
+    second: {fileID: 2100000, guid: fd38339c151c74bafaabea2b6c7abde2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Chili
+    second: {fileID: 2100000, guid: d7a17eba052e74c00a12c57807022dee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Lime
+    second: {fileID: 2100000, guid: b9d8859e58f67473a977e77150565829, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 1
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,274 @@
+fileFormatVersion: 2
+guid: 2997d127ab0ef41a9b031f6911dc8a98
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_BambooCulms
+    second: {fileID: 2100000, guid: 7351878dfc83c43799ddfa179aa1d453, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Bananas
+    second: {fileID: 2100000, guid: bd0bd0b2d299a4b5fbbcb6258b4b8e7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Coconuts
+    second: {fileID: 2100000, guid: 74af06d3b447b463bb99d9ed7aea4a2b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_FarFields
+    second: {fileID: 2100000, guid: d4dc502b765cf4e6fa0177b026834271, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ForestBelt
+    second: {fileID: 2100000, guid: 8c523d5afb6b44065a2797fb741efa9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ForestTrunks
+    second: {fileID: 2100000, guid: 24b5f3debb03248b19ebdebeaa84f2ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_LilyPads
+    second: {fileID: 2100000, guid: 2130e1c6c40dd4f15a137b362332c62a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Lotus
+    second: {fileID: 2100000, guid: 2db525f12e1eb4f1da2ddd588f13774f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_MAT_KH_PalmFrondFallen
+    second: {fileID: 2100000, guid: 7bad515353a9b4c8f91e422093e082e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Mountains
+    second: {fileID: 2100000, guid: f4a13d03522df43ecb86803fb2a1c06e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Paddy
+    second: {fileID: 2100000, guid: d023efafd1b3e4bc092ace3c6767823a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PaddyRipe
+    second: {fileID: 2100000, guid: 77526600fd0ef44a6b06015fcc09a9ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PalmFrond
+    second: {fileID: 2100000, guid: f50bb5e5bb87140edb8345b3778cd6a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PalmFrondDry
+    second: {fileID: 2100000, guid: e8acd5f6641ae4ed2a37fd9b5235c9ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PondBank
+    second: {fileID: 2100000, guid: e85b50c35fbaf4a85af5d86331d35351, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PondMud
+    second: {fileID: 2100000, guid: 86cdae3c89b704467aad6ab0b1924929, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PondPier
+    second: {fileID: 2100000, guid: 4972195fabd5c4be3a00a67fb1870dba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PondPierPosts
+    second: {fileID: 2100000, guid: 87c3d74f30b404f48bb7413db58f2aca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PondWater
+    second: {fileID: 2100000, guid: e2319794848484f2ca2c6cfd8dfc8d46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_RubberCanopy
+    second: {fileID: 2100000, guid: 7558bc55238734c0c919eda05c2bb54a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_RubberLitter
+    second: {fileID: 2100000, guid: 382c1320b150c41bc9547dea6ad32c04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_RubberTrunks
+    second: {fileID: 2100000, guid: d8334226657c645f5972b0c616ef6198, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_SugarcaneStalks
+    second: {fileID: 2100000, guid: 03d89eedb23b3443b93f74509b50ec88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_YardGround
+    second: {fileID: 2100000, guid: 945b5301082264c28af05b4621a93936, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KH_RiceBlades
+    second: {fileID: 2100000, guid: 4aa201377c3e94a67bf397a3721be569, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KH_RiceRipe
+    second: {fileID: 2100000, guid: 5980bae92203a4a4a906e549319f7fb1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_BananaAtlas
+    second: {fileID: 2100000, guid: 8738ef5d4b94841fd932e882dca48e8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Coconut
+    second: {fileID: 2100000, guid: b8c064a30b7ac467a9578bd531acfffa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_CoconutOld
+    second: {fileID: 2100000, guid: e7495a0c6479c4187aa5bee35b1f4565, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GardenAtlas
+    second: {fileID: 2100000, guid: cde079c8545cc44c78795822d15a5f53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_MangoFruit
+    second: {fileID: 2100000, guid: 1f4976954c7fd453e8e786a224bbeada, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Soil
+    second: {fileID: 2100000, guid: fd38339c151c74bafaabea2b6c7abde2, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

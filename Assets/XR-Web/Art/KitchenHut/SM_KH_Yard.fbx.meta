@@ -1,0 +1,279 @@
+fileFormatVersion: 2
+guid: 9af6e4ed0fa434dab82848c7b6e01bad
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_Beak
+    second: {fileID: 2100000, guid: d65c35d0a032e411eb22222e9595fa52, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_Comb
+    second: {fileID: 2100000, guid: c3772859f19714c50845ed9803cd44eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_Eye
+    second: {fileID: 2100000, guid: d8032b5b31367483591df4ba669556b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_HenFeather
+    second: {fileID: 2100000, guid: b569e118a4d2a4122a8369c35cd63703, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_LegYellow
+    second: {fileID: 2100000, guid: ad1dcda5d4cc544f78194b7dd04b4e9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_NeckHackle
+    second: {fileID: 2100000, guid: dc7d01256c50b457daf516ccf0d06016, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_RoosterFeather
+    second: {fileID: 2100000, guid: 3a6ad46be00ae4241b415da334390c78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_CK_TailDark
+    second: {fileID: 2100000, guid: bd2fc8b46a57e4bf1bb5f844ad436f21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Bananas
+    second: {fileID: 2100000, guid: bd0bd0b2d299a4b5fbbcb6258b4b8e7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_ChickenFeeder
+    second: {fileID: 2100000, guid: a192675daff99492fb515d3d105032f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_Plants_R1
+    second: {fileID: 2100000, guid: 1174eb3182266421fa5c6548ee684f9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Garden_Plants_R3
+    second: {fileID: 2100000, guid: 25b13cf19b0bd4a858223d37f46cbbc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PalmFrond
+    second: {fileID: 2100000, guid: f50bb5e5bb87140edb8345b3778cd6a3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_PalmFrondDry
+    second: {fileID: 2100000, guid: e8acd5f6641ae4ed2a37fd9b5235c9ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_KHB_Palms
+    second: {fileID: 2100000, guid: 0dbb744f8ff2b4e668b95778c0318b4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_BananaAtlas
+    second: {fileID: 2100000, guid: 8738ef5d4b94841fd932e882dca48e8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Dec_Tomato
+    second: {fileID: 2100000, guid: 32183d5b01fb849898f593c792e7b52d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_EggShell
+    second: {fileID: 2100000, guid: 1f9a5425edece48e2ae0f349ab240afa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_GardenAtlas
+    second: {fileID: 2100000, guid: cde079c8545cc44c78795822d15a5f53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_BasilFlower
+    second: {fileID: 2100000, guid: 87c2f633cb8fc4cabb9fc03f919129b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_BeanPod
+    second: {fileID: 2100000, guid: 3ef2a3d650d9544bb989a8ad3917d2c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_ChiliGreen
+    second: {fileID: 2100000, guid: 6d4114f8f4bff42da990200826aee995, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Flower
+    second: {fileID: 2100000, guid: 13a8c76dc3704445cb725da8b75cd75f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Galangal
+    second: {fileID: 2100000, guid: fbe8cdada7d4d442aa8c7c36a5dae9db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_GalangalPink
+    second: {fileID: 2100000, guid: 61e61fc8498e34399b15e2903e335fa8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_MangoFruit
+    second: {fileID: 2100000, guid: 1f4976954c7fd453e8e786a224bbeada, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_OnionWhite
+    second: {fileID: 2100000, guid: a0f257bf9a1f4441bafc52970129a8b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_PapayaFruit
+    second: {fileID: 2100000, guid: 14a09a819447f4a4f9a965fbede450b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_PeaEggplant
+    second: {fileID: 2100000, guid: e598ba5d6e7e540d182ea70f447a8c5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_Shallot
+    second: {fileID: 2100000, guid: 29e49d0f20eb14c2aa44331bdc52e94e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_Garden_ThaiEggplant
+    second: {fileID: 2100000, guid: a55ca765abf434013bbe74aec94d807c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Chili
+    second: {fileID: 2100000, guid: d7a17eba052e74c00a12c57807022dee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_TK_V_Lime
+    second: {fileID: 2100000, guid: b9d8859e58f67473a977e77150565829, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

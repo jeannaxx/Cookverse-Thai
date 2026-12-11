@@ -1,0 +1,1344 @@
+{
+ "materials": [
+  {
+   "name": "MAT_KHB_Posts",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Posts_BC"
+  },
+  {
+   "name": "MAT_KHB_Floor",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Floor_BC"
+  },
+  {
+   "name": "MAT_KHB_Walls",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Walls_BC"
+  },
+  {
+   "name": "MAT_KHB_Frames",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Frames_BC"
+  },
+  {
+   "name": "MAT_KHB_Shutter_S_L",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Shutter_S_L_BC"
+  },
+  {
+   "name": "MAT_KHB_Shutter_S_R",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Shutter_S_R_BC"
+  },
+  {
+   "name": "MAT_KHB_Shutter_N_L",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Shutter_N_L_BC"
+  },
+  {
+   "name": "MAT_KHB_Shutter_N_R",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Shutter_N_R_BC"
+  },
+  {
+   "name": "MAT_KHB_Door_L",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Door_L_BC"
+  },
+  {
+   "name": "MAT_KHB_Door_R",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Door_R_BC"
+  },
+  {
+   "name": "MAT_KHB_Curtain",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    0.8199999928474426
+   ],
+   "transparent": true,
+   "baseMap": "T_KH_SM_KH_Curtain_BC"
+  },
+  {
+   "name": "MAT_KHB_Flap_Garden",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Flap_Garden_BC"
+  },
+  {
+   "name": "MAT_KHB_Flap_Garden_Prop",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Flap_Garden_Prop_BC"
+  },
+  {
+   "name": "MAT_KHB_Flap_Hearth",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Flap_Hearth_BC"
+  },
+  {
+   "name": "MAT_KHB_Flap_Hearth_Prop",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Flap_Hearth_Prop_BC"
+  },
+  {
+   "name": "MAT_KHB_Ledge",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Ledge_BC"
+  },
+  {
+   "name": "MAT_KHB_FlowerPots",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_FlowerPots_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_Soil",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_GardenSoil_BC"
+  },
+  {
+   "name": "MAT_TK_GardenAtlas",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_TK_GardenAtlas_BC"
+  },
+  {
+   "name": "MAT_KHB_Portulaca_Flower_Pink",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Portulaca_Flower_Pink_BC"
+  },
+  {
+   "name": "MAT_KHB_Portulaca_FlowerCenter",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Portulaca_FlowerCenter_BC"
+  },
+  {
+   "name": "MAT_KHB_Portulaca_Flower_Orange",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Portulaca_Flower_Orange_BC"
+  },
+  {
+   "name": "MAT_KHB_Portulaca_Flower_Yellow",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Portulaca_Flower_Yellow_BC"
+  },
+  {
+   "name": "MAT_KHB_Roof",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Roof_BC"
+  },
+  {
+   "name": "MAT_KHB_Bargeboard",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Bargeboard_BC"
+  },
+  {
+   "name": "MAT_KHB_Skirt",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Skirt_BC"
+  },
+  {
+   "name": "MAT_KHB_Chan",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Chan_BC"
+  },
+  {
+   "name": "MAT_KHB_ChanFrame",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_ChanFrame_BC"
+  },
+  {
+   "name": "MAT_KHB_ChanRail",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_ChanRail_BC"
+  },
+  {
+   "name": "MAT_KHB_ChanLow",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_ChanLow_BC"
+  },
+  {
+   "name": "MAT_KHB_Suea",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Suea_BC"
+  },
+  {
+   "name": "MAT_KHB_LowTable",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_LowTable_BC"
+  },
+  {
+   "name": "MAT_KHB_Cushion",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Cushion_BC"
+  },
+  {
+   "name": "MAT_KHB_Calendar",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Calendar_BC"
+  },
+  {
+   "name": "MAT_KH_Calendar",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_Calendar"
+  },
+  {
+   "name": "MAT_KHB_CalendarHanger",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_CalendarHanger_BC"
+  },
+  {
+   "name": "MAT_KHB_RockingChair",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_RockingChair_BC"
+  },
+  {
+   "name": "MAT_KHB_RockingChairCushion",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_RockingChairCushion_BC"
+  },
+  {
+   "name": "MAT_KHB_LampPosts",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_LampPosts_BC"
+  },
+  {
+   "name": "MAT_KH_LampGlow",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1.0,
+    0.7799999713897705,
+    0.44999998807907104,
+    1.0
+   ],
+   "emission": [
+    3.0,
+    1.8600000143051147,
+    0.8400000035762787
+   ]
+  },
+  {
+   "name": "MAT_KH_WoodDark",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    0.800000011920929,
+    0.800000011920929,
+    0.800000011920929,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Ground",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "brown_mud_leaves_01_Diffuse_1k"
+  },
+  {
+   "name": "MAT_KHB_Palms",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Palms_BC"
+  },
+  {
+   "name": "MAT_KHB_Bananas",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Bananas_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_BasilFlower",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.4000000059604645,
+    0.1599999964237213,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_KHB_Garden_Plants_R1",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_Plants_R1_BC"
+  },
+  {
+   "name": "MAT_TK_V_Chili",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "baseColor": [
+    0.800000011920929,
+    0.05999999865889549,
+    0.03999999910593033,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_ChiliGreen",
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "baseColor": [
+    0.11999999731779099,
+    0.4000000059604645,
+    0.05000000074505806,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Dec_Tomato",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "baseColor": [
+    0.800000011920929,
+    0.10000000149011612,
+    0.05999999865889549,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_Galangal",
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "baseColor": [
+    0.41999998688697815,
+    0.27000001072883606,
+    0.1599999964237213,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_GalangalPink",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.6000000238418579,
+    0.20000000298023224,
+    0.25,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_ThaiEggplant",
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "baseColor": [
+    0.6200000047683716,
+    0.75,
+    0.44999998807907104,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_Flower",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.550000011920929,
+    0.4000000059604645,
+    0.699999988079071,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_PeaEggplant",
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "baseColor": [
+    0.10000000149011612,
+    0.30000001192092896,
+    0.05000000074505806,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_OnionWhite",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.8500000238418579,
+    0.8500000238418579,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_Shallot",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    0.5,
+    0.18000000715255737,
+    0.20000000298023224,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_WallPlank",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "weathered_brown_planks_Diffuse_1k"
+  },
+  {
+   "name": "MAT_KHB_Garden_Plants_R3",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_Garden_Plants_R3_BC"
+  },
+  {
+   "name": "MAT_TK_Garden_BeanPod",
+   "metallic": 0.0,
+   "smoothness": 0.6,
+   "baseColor": [
+    0.25,
+    0.47999998927116394,
+    0.10000000149011612,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_PapayaFruit",
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "baseColor": [
+    0.20000000298023224,
+    0.44999998807907104,
+    0.07999999821186066,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Garden_MangoFruit",
+   "metallic": 0.0,
+   "smoothness": 0.6,
+   "baseColor": [
+    0.44999998807907104,
+    0.6000000238418579,
+    0.11999999731779099,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_V_Lime",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    0.25,
+    0.6200000047683716,
+    0.07999999821186066,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Bamboo",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "bamboo_wall_Diffuse_1k"
+  },
+  {
+   "name": "MAT_KHB_ChickenFeeder",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_TK_ChickenFeeder_BC"
+  },
+  {
+   "name": "MAT_TK_EggShell",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "baseColor": [
+    0.44999998807907104,
+    0.27000001072883606,
+    0.15000000596046448,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Timber",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "brown_planks_05_Diffuse_1k"
+  },
+  {
+   "name": "MAT_CK_RoosterFeather",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    0.20000000298023224,
+    0.03999999910593033,
+    0.012000000104308128,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_TailDark",
+   "metallic": 0.0,
+   "smoothness": 0.65,
+   "baseColor": [
+    0.00800000037997961,
+    0.019999999552965164,
+    0.012000000104308128,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_Comb",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.550000011920929,
+    0.029999999329447746,
+    0.019999999552965164,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_LegYellow",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "baseColor": [
+    0.6000000238418579,
+    0.44999998807907104,
+    0.11999999731779099,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_Beak",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    0.550000011920929,
+    0.41999998688697815,
+    0.18000000715255737,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_Eye",
+   "metallic": 0.0,
+   "smoothness": 0.8,
+   "baseColor": [
+    0.019999999552965164,
+    0.009999999776482582,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_NeckHackle",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    0.3499999940395355,
+    0.15000000596046448,
+    0.029999999329447746,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_CK_HenFeather",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    0.20000000298023224,
+    0.10000000149011612,
+    0.03999999910593033,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_KHB_Paddy",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Paddy_BC"
+  },
+  {
+   "name": "MAT_KH_RiceBlades",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_KH_RiceBlades"
+  },
+  {
+   "name": "MAT_KHB_PaddyRipe",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_PaddyRipe_BC"
+  },
+  {
+   "name": "MAT_KH_RiceRipe",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_KH_RiceBladesRipe"
+  },
+  {
+   "name": "MAT_KHB_RubberLitter",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_RubberLitter_BC"
+  },
+  {
+   "name": "MAT_KHB_RubberTrunks",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_RubberTrunks_BC"
+  },
+  {
+   "name": "MAT_KHB_RubberCanopy",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_RubberCanopy_BC"
+  },
+  {
+   "name": "MAT_KHB_Coconuts",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Coconuts_BC"
+  },
+  {
+   "name": "MAT_KHB_FarFields",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_FarFields_BC"
+  },
+  {
+   "name": "MAT_KHB_Mountains",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Mountains_BC"
+  },
+  {
+   "name": "MAT_KHB_YardGround",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_YardGround_BC"
+  },
+  {
+   "name": "MAT_KHB_MAT_KH_PalmFrondFallen",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_KH_MAT_KH_PalmFrondFallen_A_BC"
+  },
+  {
+   "name": "MAT_TK_CoconutOld",
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "baseColor": [
+    0.2199999988079071,
+    0.11999999731779099,
+    0.03999999910593033,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_TK_Coconut",
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "baseColor": [
+    0.1599999964237213,
+    0.30000001192092896,
+    0.03999999910593033,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_KHB_ForestBelt",
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_ForestBelt_BC"
+  },
+  {
+   "name": "MAT_KHB_ForestTrunks",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_ForestTrunks_BC"
+  },
+  {
+   "name": "MAT_KHB_PondMud",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_PondMud_BC"
+  },
+  {
+   "name": "MAT_KHB_PondWater",
+   "metallic": 0.0,
+   "smoothness": 0.96,
+   "baseColor": [
+    1,
+    1,
+    1,
+    0.550000011920929
+   ],
+   "transparent": true,
+   "baseMap": "T_KH_SM_KH_PondWater_BC"
+  },
+  {
+   "name": "MAT_KHB_PondBank",
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_PondBank_BC"
+  },
+  {
+   "name": "MAT_KHB_LilyPads",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_LilyPads_BC"
+  },
+  {
+   "name": "MAT_KHB_Lotus",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Lotus_BC"
+  },
+  {
+   "name": "MAT_KHB_PondPier",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_PondPier_BC"
+  },
+  {
+   "name": "MAT_KHB_PondPierPosts",
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_PondPierPosts_BC"
+  },
+  {
+   "name": "MAT_KHB_SugarcaneStalks",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_SugarcaneStalks_BC"
+  },
+  {
+   "name": "MAT_KHB_BambooCulms",
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_BambooCulms_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_01",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_01_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_02",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_02_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_03",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_03_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_04",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_04_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_05",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_05_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_06",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_06_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_07",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_07_BC"
+  },
+  {
+   "name": "MAT_KHB_Fish_08",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Fish_08_BC"
+  },
+  {
+   "name": "MAT_KHB_Duck_01",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Duck_01_BC"
+  },
+  {
+   "name": "MAT_KH_DuckOrange",
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "baseColor": [
+    0.949999988079071,
+    0.44999998807907104,
+    0.05999999865889549,
+    1.0
+   ]
+  },
+  {
+   "name": "MAT_KHB_Duck_02",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "baseMap": "T_KH_SM_KH_Duck_02_BC"
+  },
+  {
+   "name": "MAT_KHB_PalmFrond",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_KH_MAT_TK_PalmFrond_A_BC"
+  },
+  {
+   "name": "MAT_KHB_PalmFrondDry",
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_KH_MAT_TK_PalmFrondDry_A_BC"
+  },
+  {
+   "name": "MAT_TK_BananaAtlas",
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "baseColor": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "alphaClip": true,
+   "baseMap": "T_TK_BananaAtlas_BC"
+  }
+ ]
+}

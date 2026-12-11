@@ -13,6 +13,20 @@
 - [ ] ของในครัวรวม ~171k สามเหลี่ยม: เช็ก FPS บน Quest
 - หมายเหตุ: วัตถุ 26 ชิ้นที่ใช้ภาพไม้/ไผ่แต่ไม่มี UV จะเห็นเป็นสีเดียว (เหมือนใน Blender)
 
+## 0.1 เรือนครัวใหม่ `KitchenHut` (11 ธ.ค.): แทนหมู่เรือนไทยเดิม
+- ต้นฉบับ: ฉาก Blender `KitchenHut` ใน `HouseThai.blend` · export ด้วย `Docs/Model/ThaiKitchen/Unity/kh_export_kitchenhut.py` (รันกับสำเนาไฟล์ใน Blender แบบ background: bake วัสดุ procedural เป็นภาพแล้ว export)
+- [x] FBX 5 ไฟล์ที่ `Assets/XR-Web/Art/KitchenHut/`: `SM_KH_Hut` (ตัวเรือน ชานสองระดับ ของในครัว ~16k) · `SM_KH_Colliders` (ทางลาดล่องหน 2 ชิ้น) · `SM_KH_Yard` (ลาน แปลงผัก ไก่ รั้ว ~194k) · `SM_KH_Land` (ทุ่งนา สวนยาง ป่า ภูเขา บ่อปลา ~135k) · `SM_KH_Animals` (ปลา 8 + เป็ด 2 มีคลิปวน 360 เฟรม @24fps)
+- [x] texture 85 ไฟล์ (~44 MB) ใน `KitchenHut/Textures/` · วัสดุอยู่ใน `KitchenHut_Materials.json`
+- [x] สคริปต์ `Assets/XR-Web/Editor/M5KitchenHutImport.cs` (ตั้งค่า import) + `M5KitchenHutMaterials.cs` (สร้างวัสดุ URP จาก json · เมนู Tools › Cookverse Thai › M5 › Build KitchenHut Materials)
+- [ ] เปิด Unity ให้ import เสร็จ แล้วกดเมนู Build KitchenHut Materials 1 ครั้ง
+- [ ] เปิดฉาก แล้วกดเมนู Tools › Cookverse Thai › M5 › **Swap Scene To KitchenHut** (สคริปต์ `M5KitchenHutSwap.cs`): ปิดตัวบ้าน/พื้น/ลานเดิม · ใส่ FBX ใหม่ 5 ไฟล์ · ของในครัวเดิม `SM_TK_KitchenItems` + ของตกแต่งที่ใช้ใน `SM_TK_Props` (รายชื่อใน `KitchenHut_OldParts.json`) ลดลง 1 ม. · ย้าย XR Origin ไปยืนบนระเบียง · แล้ว Cmd+S เช็กขนาด/ทิศ
+- [ ] จุดเกิดผู้เล่น/สถานีทำอาหาร ต้องย้ายมาในครัวใหม่ (layout ไม่เหมือนเดิม)
+- [ ] ประตูตู้เย็น บานตู้กับข้าว เก้าอี้โยก: จุดหมุนตั้งไว้แล้ว ใส่สคริปต์เปิด/ปิด/โยกเอง
+- [ ] โคมไฟหัวเสา `SM_KH_LampGlow`: วาง Point Light สีส้มในโคมแต่ละดวง
+- [ ] ท้องฟ้า: Skybox + Directional Light + Fog (หมอกบาง ๆ ให้ภูเขาจาง)
+- [ ] สามเหลี่ยมรวม ~347k: Quest ต้องทำ LOD/ลดต้นไม้ไกล (มะพร้าว กล้วย หญ้า เป็นก้อนใหญ่สุด)
+- [ ] ลบของเดิม `Assets/XR-Web/Art/ThaiHouse/` ได้เมื่อฉากเล่นจบด้วยของใหม่แล้วเท่านั้น
+
 ## 1. พัดลมตั้งพื้น (หอนั่ง)
 - [ ] **พัดลมตั้งพื้นในครัว** `SM_TK_KitchenFan_Base/_Head/_Blades` (สำเนาพัดลมหอนั่ง ใช้ mesh เดียวกัน · ชิดผนังด้านซ้ายของครัว ข้างเสา (x 5.42, y −1.2) หันเข้ากลางครัว · เพิ่ม 1 ธ.ค.) → ใช้สคริปต์ส่าย/ใบพัดหมุนชุดเดียวกับข้อด้านล่าง (`tk_oscillate_deg=40`, `tk_spin=1`) · เช็กว่าส่าย ±40° แล้วหัวไม่ชนผนัง/ตู้เย็น
 - [ ] ลำดับชั้น: `SM_TK_Fan_Base` → `SM_TK_Fan_Head` → `SM_TK_Fan_Blades`
